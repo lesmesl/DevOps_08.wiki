@@ -47,6 +47,5 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 - [Video de demostración de Proyecto - Arquitectura]()
 
 
-
-#### Manual de Configuración
-- [Manual de configuración del entorno de desarrollo y despliegue]()
+#### Manual de Configuración del despliegue en AWS 
+- [**Manual de configuración del despliegue en AWS**](https://github.com/user-attachments/files/17452459/tutorial-deployt-devops08.pdf)
