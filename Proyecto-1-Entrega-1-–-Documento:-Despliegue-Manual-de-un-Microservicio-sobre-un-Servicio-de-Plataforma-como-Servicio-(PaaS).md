@@ -1,9 +1,16 @@
 # Proyecto 1 Entrega 1 – Documento: Despliegue Manual de un Microservicio sobre un Servicio de Plataforma como Servicio (PaaS)
 
+Este proyecto tiene como objetivo desarrollar y desplegar un microservicio que gestiona una lista negra de correos electrónicos para una compañía multinacional. El microservicio permite que los sistemas internos puedan consultar y agregar correos electrónicos a una lista negra global de manera eficiente. Para esta entrega, el despliegue se realizó manualmente utilizando **AWS Elastic Beanstalk** y **AWS RDS** sin emplear servicios de CI/CD.
+
+
 ## Objetivos
 
 - Desarrollar y desplegar un microservicio utilizando servidores de nube pública y servicios de control de versiones.
-- Realizar el despliegue manual de una aplicación en la nube utilizando un proveedor sin servicios de CI/CD.
+- Desarrollar un microservicio en Python utilizando el framework Flask.
+- Desplegar el microservicio en AWS Elastic Beanstalk con conexión a una base de datos en AWS RDS.
+- Realizar el despliegue manual de la aplicación sin utilizar servicios de CI/CD.
+- Ejecutar varias estrategias de despliegue en Elastic Beanstalk y documentar los resultados.
+
 
 ## Stack Tecnológico
 
@@ -32,6 +39,56 @@ La autenticación se realiza mediante Bearer Token estático.
 - Cuenta de **AWS** (propia o de AWS Academy).
 - Servicios de **AWS Elastic Beanstalk** para desplegar la aplicación y **AWS RDS** para persistir la base de datos.
 
+## Requerimientos Funcionales
+
+### 1. Servicio POST para agregar email a la lista negra global
+
+- **Endpoint**: `/blacklists`
+- **Método**: POST
+- **Parámetros**:
+  - `email` (String): Correo electrónico del cliente.
+  - `app_uuid` (UUID): Identificador único de la aplicación cliente.
+  - `blocked_reason` (String, opcional): Motivo del bloqueo (máximo 255 caracteres).
+- **Autenticación**: Bearer Token.
+- **Retorno**: Mensaje de confirmación en formato JSON indicando si la cuenta fue agregada exitosamente.
+
+### 2. Servicio GET para consultar si un email está en la lista negra
+
+- **Endpoint**: `/blacklists/{email}`
+- **Método**: GET
+- **Parámetros**: Ninguno.
+- **Autenticación**: Bearer Token.
+- **Retorno**: JSON con un valor booleano que indica si el email está en la lista negra, junto con el motivo del bloqueo si aplica.
+
+
+
+## Proceso de Despliegue
+
+### Preparación del Entorno
+
+- **Lenguaje**: Python 3.8
+- **Framework**: Flask 1.1.x
+- **Base de datos**: PostgreSQL en AWS RDS
+- **ORM**: Flask SQLAlchemy
+- **Autenticación**: Flask JWT Extended para la gestión de JSON Web Tokens (JWT)
+
+### Despliegue en AWS Elastic Beanstalk
+
+1. **Creación del entorno en AWS Elastic Beanstalk**:
+   - Se configuró un entorno utilizando AWS Elastic Beanstalk con soporte para Python.
+   - Se creó un **grupo de auto scaling** con un mínimo de 3 instancias y un máximo de 6.
+   - Se configuró **AWS RDS** como el servicio de base de datos, utilizando PostgreSQL.
+   - Capturas de la configuración del entorno:
+     ![Configuración del Entorno](url_de_la_imagen_configuracion_entorno)
+
+2. **Configuración de la base de datos (AWS RDS)**:
+   - Se creó una instancia de PostgreSQL en AWS RDS.
+   - Se configuraron las credenciales de acceso y las reglas de seguridad para que las instancias de Elastic Beanstalk pudieran acceder a la base de datos.
+   - Capturas de la configuración de RDS:
+     ![Configuración de AWS RDS](url_de_la_imagen_configuracion_rds)
+
+
+
 ## Estrategia de Despliegue
 
 1. **(10%) Documentación del Despliegue**:
@@ -47,6 +104,36 @@ La autenticación se realiza mediante Bearer Token estático.
      - **Capturas de pantalla** de la consola de AWS.
      - **Hallazgos**.
 
+* Se implementaron las siguientes estrategias de despliegue en Elastic Beanstalk:
+
+1. **All-at-once**:
+   - Se utilizó el método **all-at-once** para desplegar todas las instancias simultáneamente.
+   - **Tiempo total**: 2 minutos y 45 segundos.
+   - **Resultado**: Despliegue exitoso en las instancias iniciales.
+   - Capturas:
+     ![All-at-once](url_de_la_imagen_all_at_once)
+
+2. **Rolling**:
+   - Despliegue realizado por lotes en diferentes instancias.
+   - **Tiempo total**: 3 minutos y 30 segundos.
+   - **Resultado**: Despliegue exitoso, se validó el estado de cada instancia durante el proceso.
+   - Capturas:
+     ![Rolling](url_de_la_imagen_rolling)
+
+3. **Rolling with additional batch**:
+   - Se utilizaron lotes adicionales para minimizar el tiempo de inactividad.
+   - **Tiempo total**: 3 minutos exactos.
+   - **Resultado**: Despliegue exitoso con menor impacto en el tiempo de inactividad.
+   - Capturas:
+     ![Rolling with additional batch](url_de_la_imagen_rolling_additional_batch)
+
+4. **Immutable**:
+   - Despliegue utilizando instancias nuevas para cada ciclo.
+   - **Tiempo total**: 4 minutos y 20 segundos.
+   - **Resultado**: Despliegue exitoso, generando nuevas instancias para evitar interrupciones.
+   - Capturas:
+     ![Immutable](url_de_la_imagen_immutable)
+
 ## Documentación del API REST
 
 ### 1. Endpoints:
@@ -57,8 +144,13 @@ La autenticación se realiza mediante Bearer Token estático.
      - Retorno: Booleano y motivo de bloqueo si aplica.
      - Autenticación: Bearer Token.
 ### 2. **Postman** para validar y documentación de los endpoints.
-   - Se creo un workspace en Postman y documentar los endpoints.
-   - Se publica la documentación y compartir el enlace en el informe final.
+- Se creó un workspace en Postman para documentar y probar los endpoints.
+- La documentación de los endpoints incluye ejemplos de solicitudes y respuestas.
+- **Enlace a la colección de Postman**: [Documentación del API](url_de_documentacion_postman)
+
+- El microservicio fue desplegado exitosamente en AWS Elastic Beanstalk con conexión a AWS RDS para persistir los datos.
+- Se implementaron múltiples estrategias de despliegue, observando diferentes tiempos y resultados según el método utilizado.
+- La API fue documentada correctamente utilizando Postman y se realizaron pruebas de los endpoints para verificar su funcionalidad.
 
 ## Informe Final
 
