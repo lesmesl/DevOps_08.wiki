@@ -173,10 +173,13 @@ Para el almacenamiento persistente, usamos **AWS RDS** con el motor **PostgreSQL
 
 En este proyecto se probaron cuatro estrategias de despliegue diferentes, todas ejecutadas en AWS Elastic Beanstalk:
 
-1. **All-at-Once**: Se desplegaron todas las instancias simultáneamente. Este método es rápido pero puede generar tiempo de inactividad si una instancia falla.
-2. **Rolling**: Las instancias fueron actualizadas en grupos pequeños, minimizando el tiempo de inactividad.
-3. **Rolling with Additional Batch**: Similar al despliegue rolling, pero se lanzaron instancias adicionales para asegurar capacidad continua durante la actualización.
-4. **Inmutable**: Se crearon nuevas instancias EC2 para el despliegue. Una vez comprobada su estabilidad, las instancias anteriores fueron eliminadas.
+  * [**Proyecto 1 entrega 1 - Manual de despliegue.pdf**](https://github.com/user-attachments/files/17454917/Proyecto.1.entrega.1.-.Manual.de.despliegue.pdf)
+  * [**Proyecto 1 entrega 1 - API Postman documentación.pdf**](https://github.com/user-attachments/files/17454918/Proyecto.1.entrega.1.-.API.Postman.documentacion.pdf)
+  * [**Proyecto 1 entrega 1 - Swagger documentación.pdf**](https://github.com/user-attachments/files/17454924/Proyecto.1.entrega.1.-.Swagger.documentacion.pdf)
+  * [**Proyecto 1 entrega 1 - Documento de estrategía 1 - política deployment rolling.pdf**](https://github.com/user-attachments/files/17454921/Proyecto.1.entrega.1.-.Documento.de.estrategia.1.-.politica.deployment.rolling.pdf)
+  * [**Proyecto 1 entrega 1 - Documento de estrategía 2 - política deployment all-at-once.pdf**](https://github.com/user-attachments/files/17454922/Proyecto.1.entrega.1.-.Documento.de.estrategia.2.-.politica.deployment.all-at-once.pdf)
+  * [**Proyecto 1 entrega 1 - Documento de estrategía 3 - política deployment rolling batch.pdf**](https://github.com/user-attachments/files/17454923/Proyecto.1.entrega.1.-.Documento.de.estrategia.3.-.politica.deployment.rolling.batch.pdf)
+  * [**Proyecto 1 entrega 1 - Documento de estrategía 4 - política Deployment inmutable.pdf**](https://github.com/user-attachments/files/17455042/Proyecto.1.entrega.1.-.Documento.de.estrategia.4.-.politica.Deployment.inmutable.pdf)
 
 ## Gestión de Cambios 
 | ID  | Tipo          | Cambio                                             | Impacto                                           | Decisión                                             |
