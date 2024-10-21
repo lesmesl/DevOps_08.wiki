@@ -19,7 +19,7 @@ Las reuniones de trabajo establecidas son:
 El flujo de trabajo para el desarrollo del microservicio se encuentra documentado en la sección de [**Flujos de Trabajo**](https://github.com/lesmesl/DevOps_08/wiki/Flujos-de-Trabajo).
 
 ## Enlaces  al Repositorio del Proyecto
-- [README]()
+- [README](https://github.com/lesmesl/DevOps_08/blob/main/README.md)
 - [WIKI]()
 - [Diseño de Arquitectura]()
 - [Código General de Aplicación]()
@@ -37,10 +37,9 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 - [Video de demostración del Proyecto - API]()
 
 #### Documentación en Postman de la API REST
-- [Página WIKI Proyecto Entrega 1: Documentación del API REST en Postman]()
-- [Workspace de Colecciones Postman: Lista Negra API]()
-- [Código de Colecciones Postman: Lista Negra API.postman_collection.json]()
-- [Código de Environment backend Cloud.postman_environment.json]()
+- [Página WIKI Proyecto Entrega 1: Documentación del API REST en Postman](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-Entrega-1-%E2%80%93-Documento:-Despliegue-Manual-de-un-Microservicio-sobre-un-Servicio-de-Plataforma-como-Servicio-(PaaS))
+- [Workspace de Colecciones Postman: Lista Negra API](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
+- [Código de Colecciones Postman: Blacklist.json](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
 - [Video de demostración de Proyecto - API y Colecciones en Postman]()
 
 #### Arquitectura de la Aplicación
