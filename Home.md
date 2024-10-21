@@ -32,11 +32,15 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 
 #### Entregables:
 * **Microservicio desarrollado con funcionalidades básicas implementadas.**
-  * **Backend REST funcional para la gestión de la lista negra**
 
 * **Documentos Sustentación PDF Entrega 1**
   * 
+  * 
+  * 
+  * 
+  * 
 
+  * **Backend REST funcional para la gestión de la lista negra**
     - [**Página WIKI Proyecto Entrega 1 – Documento: Despliegue Manual de un Microservicio sobre un Servicio de Plataforma como Servicio (PaaS)**](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-Entrega-1-%E2%80%93-Documento:-Despliegue-Manual-de-un-Microservicio-sobre-un-Servicio-de-Plataforma-como-Servicio-(PaaS))
     - [**Código del Microservicio**](https://github.com/lesmesl/DevOps_08/tree/main/src)
     - [**Video de demostración del Proyecto - API + Postman + Despliegue Manual AWS**](https://youtu.be/3lnxuC3pQtI)
