@@ -39,7 +39,7 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
   * Documentación en Postman de la API REST
     * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
     * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
-    * [**Video de demostración de Proyecto - API y Colecciones en Postman**]()
+
 
   * **Arquitectura de la Aplicación**
     * [**Página Wiki - Entrega 1 - Documento de Arquitectura**](https://github.com/lesmesl/DevOps_08/wiki/Entrega-1:-Documento-Arquitectura)
