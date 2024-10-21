@@ -8,8 +8,8 @@ Este microservicio sigue los principios de microservicios modernos, proporcionan
 
 ### Ver soportes de Documentación: 
 
-    * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
-    * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
+  * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion**](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
+  * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
 
 ## Autenticación:
 Exceptuando el endpoint de Health Check, todas las solicitudes requieren un Bearer Token. Para las pruebas, se utilizan los siguientes tokens:
