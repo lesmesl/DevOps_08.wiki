@@ -38,31 +38,6 @@ Desarrollar un microservicio para gestionar una lista negra de correos electrón
 - Cuenta de **AWS** (propia o de AWS Academy).
 - Servicios de **AWS Elastic Beanstalk** para desplegar la aplicación y **AWS RDS** para persistir la base de datos.
 
-## Requerimientos Funcionales
-
-### 1. Servicio POST para agregar email a la lista negra global
-
-- **Endpoint**: `/blacklists`
-- **Método**: POST
-- **Parámetros**:
-  - `email` (String): Correo electrónico del cliente.
-  - `app_uuid` (UUID): Identificador único de la aplicación cliente.
-  - `blocked_reason` (String, opcional): Motivo del bloqueo (máximo 255 caracteres).
-- **Autenticación**: Bearer Token.
-- **Retorno**: Mensaje de confirmación en formato JSON indicando si la cuenta fue agregada exitosamente.
-
-### 2. Servicio GET para consultar si un email está en la lista negra
-
-- **Endpoint**: `/blacklists/{email}`
-- **Método**: GET
-- **Parámetros**: Ninguno.
-- **Autenticación**: Bearer Token.
-- **Retorno**: JSON con un valor booleano que indica si el email está en la lista negra, junto con el motivo del bloqueo si aplica.
-
-### 3. [**Código del Microservicio Desarrollado**](https://github.com/lesmesl/DevOps_08/tree/main/src): Ver Código de la aplicación desarrollada. 
-
-## Proceso de Despliegue
-
 ### Preparación del Entorno
 
 - **Lenguaje**: Python 3.8
@@ -71,53 +46,34 @@ Desarrollar un microservicio para gestionar una lista negra de correos electrón
 - **ORM**: Flask SQLAlchemy
 - **Autenticación**: Flask JWT Extended para la gestión de JSON Web Tokens (JWT)
 
-### Despliegue en AWS Elastic Beanstalk
- 
-Pasos a Pasos completo de Despligue - Ver PDF: 
-   * [**Proyecto 1 entrega 1 – Documento.pdf - Manual de configuracion y despliegue en AWS**](https://github.com/user-attachments/files/17452459/tutorial-deployt-devops08.pdf)
 
-1. **Creación del entorno en AWS Elastic Beanstalk**:
-   - Se configuró un entorno utilizando AWS Elastic Beanstalk con soporte para Python.
-   - Se creó un **grupo de auto scaling** con un mínimo de 3 instancias y un máximo de 6.
-   - Se configuró **AWS RDS** como el servicio de base de datos, utilizando PostgreSQL.
-   - Ejemplos de capturas de la configuración del entorno:
-     * ![image](https://github.com/user-attachments/assets/2d704ce8-8229-4e93-92cf-2c675d071f27)
-     * ![Autoscalin](https://github.com/user-attachments/assets/c80dae1c-6198-4c74-bd31-d51ee7feca8d)
-     * ![Configuración del Entorno](https://github.com/user-attachments/assets/101cd3a6-2cd7-4059-b787-b95fc3b080ef)
-     * ![Configuración del Entorno](https://github.com/user-attachments/assets/d009b629-06ed-40a7-8c99-1cb62ac1ffa7)
-     * ![Configuración del Entorno](https://github.com/user-attachments/assets/87fa3c29-6bc1-4e12-b1ff-acd33012e3c0)
+#### Entregables:
+* **Microservicio desarrollado con funcionalidades básicas implementadas.**
 
-2. **Configuración de la base de datos (AWS RDS)**:
-   - Se creó una instancia de PostgreSQL en AWS RDS.
-   - Se configuraron las credenciales de acceso y las reglas de seguridad para que las instancias de Elastic Beanstalk pudieran acceder a la base de datos.
-   - Ejemplo de Capturas de la configuración de RDS:
-     * ![Inicio de Configuracion](https://github.com/user-attachments/assets/1d7760e5-2183-4791-a76a-d4708a09e525)
-     * ![Configuración de AWS RDS](https://github.com/user-attachments/assets/f1ab0106-a498-4191-a789-44477a89f33c)
+* **Documentos Sustentación PDF Entrega 1**
+  * [**Proyecto 1 entrega 1 - Manual de despliegue.pdf**](https://github.com/user-attachments/files/17454917/Proyecto.1.entrega.1.-.Manual.de.despliegue.pdf)
+  * [**Proyecto 1 entrega 1 - API Postman documentación.pdf**](https://github.com/user-attachments/files/17454918/Proyecto.1.entrega.1.-.API.Postman.documentacion.pdf)
+  * [**Proyecto 1 entrega 1 - Swagger documentación.pdf**](https://github.com/user-attachments/files/17454924/Proyecto.1.entrega.1.-.Swagger.documentacion.pdf)
+  * [**Proyecto 1 entrega 1 - Documento de estrategía 1 - política deployment rolling.pdf**](https://github.com/user-attachments/files/17454921/Proyecto.1.entrega.1.-.Documento.de.estrategia.1.-.politica.deployment.rolling.pdf)
+  * [**Proyecto 1 entrega 1 - Documento de estrategía 2 - política deployment all-at-once.pdf**](https://github.com/user-attachments/files/17454922/Proyecto.1.entrega.1.-.Documento.de.estrategia.2.-.politica.deployment.all-at-once.pdf)
+  * [**Proyecto 1 entrega 1 - Documento de estrategía 3 - política deployment rolling batch.pdf**](https://github.com/user-attachments/files/17454923/Proyecto.1.entrega.1.-.Documento.de.estrategia.3.-.politica.deployment.rolling.batch.pdf)
+  * [**Proyecto 1 entrega 1 - Documento de estrategía 4 - política Deployment inmutable.pdf**](https://github.com/user-attachments/files/17455042/Proyecto.1.entrega.1.-.Documento.de.estrategia.4.-.politica.Deployment.inmutable.pdf)
+  *  [**Proyecto 1 entrega 1 - Repositorio documentación y video.pdf**](https://github.com/user-attachments/files/17454928/Proyecto.1.entrega.1.-.Respositorio.documentacion.y.video.pdf)
 
+  * **Backend REST funcional para la gestión de la lista negra**
+    - [**Código del Microservicio**](https://github.com/lesmesl/DevOps_08/tree/main/src)
 
-
-## Estrategia de Despliegue
-
-1. **(10%) Documentación del Despliegue**:
-   - Capturas del paso a paso de la configuración y despliegue sobre **AWS Elastic Beanstalk** y **AWS RDS**.
-   * [**Proyecto 1 entrega 1 – Documento.pdf - Manual de configuracion y despliegue en AWS**](https://github.com/user-attachments/files/17452459/tutorial-deployt-devops08.pdf)
-
-2. **(20%) Estrategias de Despliegue**:
-   - Realizar 4 despliegues utilizando estrategias distintas en AWS Elastic Beanstalk que involucren más de una instancia (e.g., all-at-once, rolling, rolling with additional batch, immutable, traffic-splitting).
-
-
-## Documentación del API REST
-
-  * Documentación en Postman de la API REST
-    * [**Link a Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion**](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
+  * **Documentación en Postman de la API REST**
+    * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion**](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
     * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
-    * ![image](https://github.com/user-attachments/assets/4c43e806-3260-49d0-8e80-4f802fbfa404)
-    * ![image](https://github.com/user-attachments/assets/020feaea-0203-442e-9595-dd64e6f3ed0d)
+
+  * **Arquitectura de la Aplicación**
+    * [**Página Wiki - Entrega 1 - Documento de Arquitectura**](https://github.com/lesmesl/DevOps_08/wiki/Entrega-1:-Documento-Arquitectura)
+
+  * **Video Sustentación**
+    - [**Video Sustentación del Proyecto Entrega 1 - API + Postman + Despliegue Manual AWS**](https://youtu.be/3lnxuC3pQtI)
 
 
-- Se creó un workspace en Postman para documentar y probar los endpoints.
-- La documentación de los endpoints incluye ejemplos de solicitudes y respuestas.
-- **Enlace a la colección de Postman**: [Documentación del API](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
 - El microservicio fue desplegado exitosamente en AWS Elastic Beanstalk con conexión a AWS RDS para persistir los datos.
 - Se implementaron múltiples estrategias de despliegue, observando diferentes tiempos y resultados según el método utilizado.
 - La API fue documentada correctamente utilizando Postman y se realizaron pruebas de los endpoints para verificar su funcionalidad.
