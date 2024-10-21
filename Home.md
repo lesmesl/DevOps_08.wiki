@@ -20,33 +20,29 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 
 ## Enlaces  al Repositorio del Proyecto
 - [README](https://github.com/lesmesl/DevOps_08/blob/main/README.md)
-- [WIKI]()
-- [Diseño de Arquitectura]()
-- [Código General de Aplicación]()
-- [Sustentaciones en Video]()
+- [WIKI](https://github.com/lesmesl/DevOps_08/wiki)
+- [Diseño de Arquitectura](https://github.com/lesmesl/DevOps_08/wiki/Entrega-1:-Documento-Arquitectura)
+- [Código General de Aplicación](https://github.com/lesmesl/DevOps_08/tree/main/src)
+- [Sustentaciones en Video](https://github.com/lesmesl/DevOps_08/wiki/Sustentaciones-en-Video-%E2%80%90-Entregas)
 
 ## Documentación Páginas de la Wiki del Proyecto
 
 ### Semanas 1 – 2: Entrega 1 - Despliegue Manual del Microservicio en AWS
 
 #### Entregables:
-- Microservicio desarrollado con funcionalidades básicas implementadas.
-- Backend REST funcional para la gestión de la lista negra.
-- [Página WIKI Proyecto Entrega 1 - ]()
-- [Código del Microservicio]()
-- [Video de demostración del Proyecto - API]()
+* **Microservicio desarrollado con funcionalidades básicas implementadas.**
+  * **Backend REST funcional para la gestión de la lista negra**
+    - [Página WIKI Proyecto Entrega 1 - ](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-Entrega-1-%E2%80%93-Documento:-Despliegue-Manual-de-un-Microservicio-sobre-un-Servicio-de-Plataforma-como-Servicio-(PaaS))
+    - [Código del Microservicio](https://github.com/lesmesl/DevOps_08/tree/main/src)
+    - [Video de demostración del Proyecto - API + Postman + Despliegue Manual AWS]()
 
-#### Documentación en Postman de la API REST
-- [Página WIKI Proyecto Entrega 1: Documentación del API REST en Postman](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-Entrega-1-%E2%80%93-Documento:-Despliegue-Manual-de-un-Microservicio-sobre-un-Servicio-de-Plataforma-como-Servicio-(PaaS))
-- [Workspace de Colecciones Postman: Lista Negra API](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
-- [Código de Colecciones Postman: Blacklist.json](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
-- [Video de demostración de Proyecto - API y Colecciones en Postman]()
+  * Documentación en Postman de la API REST
+    * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
+    * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
+    * [**Video de demostración de Proyecto - API y Colecciones en Postman**]()
 
-#### Arquitectura de la Aplicación
-- [Página Wiki - Proyecto Entrega 1 - Documento de Arquitectura]()
-- [Proyecto Entrega 1 - Documento de Arquitectura.pdf]()
-- [Video de demostración de Proyecto - Arquitectura]()
+  * **Arquitectura de la Aplicación**
+    * [**Página Wiki - Entrega 1 - Documento de Arquitectura**](https://github.com/lesmesl/DevOps_08/wiki/Entrega-1:-Documento-Arquitectura)
 
 
-#### Manual de Configuración del despliegue en AWS 
-- [**Manual de configuración del despliegue en AWS**](https://github.com/user-attachments/files/17452459/tutorial-deployt-devops08.pdf)
+* [**Manual de configuración del despliegue en AWS**](https://github.com/user-attachments/files/17452459/tutorial-deployt-devops08.pdf)
