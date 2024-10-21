@@ -9,6 +9,9 @@
 | Irina Sinning      | i.sinning@uniandes.edu.co      |
 | Camilo Lesmes      | c.lesmesl@uniandes.edu.co      | 
 
+## Videos de sustentación
+https://youtu.be/3lnxuC3pQtI
+
 ## Reuniones de Trabajo
 Las reuniones de trabajo establecidas son:
 - **Martes**: 8:00 p.m. Reunión Inicial
