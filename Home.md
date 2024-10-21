@@ -34,11 +34,16 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 * **Microservicio desarrollado con funcionalidades básicas implementadas.**
 
 * **Documentos Sustentación PDF Entrega 1**
+  * [Proyecto 1 entrega 1 - Manual de despliegue.pdf](https://github.com/user-attachments/files/17454917/Proyecto.1.entrega.1.-.Manual.de.despliegue.pdf)
+  * [Proyecto 1 entrega 1 - API Postman documentación.pdf](https://github.com/user-attachments/files/17454918/Proyecto.1.entrega.1.-.API.Postman.documentacion.pdf)
+  * [Proyecto 1 entrega 1 - Swagger documentación.pdf](https://github.com/user-attachments/files/17454924/Proyecto.1.entrega.1.-.Swagger.documentacion.pdf)
+  * [Proyecto 1 entrega 1 - Documento de estrategía 1 - política deployment rolling.pdf](https://github.com/user-attachments/files/17454921/Proyecto.1.entrega.1.-.Documento.de.estrategia.1.-.politica.deployment.rolling.pdf)
+  * [Proyecto 1 entrega 1 - Documento de estrategía 2 - política deployment all-at-once.pdf](https://github.com/user-attachments/files/17454922/Proyecto.1.entrega.1.-.Documento.de.estrategia.2.-.politica.deployment.all-at-once.pdf)
+  * [Proyecto 1 entrega 1 - Documento de estrategía 3 - política deployment rolling batch.pdf](https://github.com/user-attachments/files/17454923/Proyecto.1.entrega.1.-.Documento.de.estrategia.3.-.politica.deployment.rolling.batch.pdf)
   * 
-  * 
-  * 
-  * 
-  * 
+  *  [Proyecto 1 entrega 1 - Respositorio documentación y video.pdf](https://github.com/user-attachments/files/17454928/Proyecto.1.entrega.1.-.Respositorio.documentacion.y.video.pdf)
+
+
 
   * **Backend REST funcional para la gestión de la lista negra**
     - [**Página WIKI Proyecto Entrega 1 – Documento: Despliegue Manual de un Microservicio sobre un Servicio de Plataforma como Servicio (PaaS)**](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-Entrega-1-%E2%80%93-Documento:-Despliegue-Manual-de-un-Microservicio-sobre-un-Servicio-de-Plataforma-como-Servicio-(PaaS))
