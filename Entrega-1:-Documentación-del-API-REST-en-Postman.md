@@ -1,63 +1,169 @@
-# Entrega 1: Documentación del API REST en Postman 
+# Blacklist Service API - Documentación
 
-# Documentación en Postman de la API REST para el Microservicio de Gestión de Lista Negra de Emails
 
-En esta entrega, hemos desarrollado una API REST para gestionar la lista negra global de correos electrónicos de una compañía multinacional. La API permite realizar consultas y agregar correos electrónicos a la lista negra. Se estructuró siguiendo las especificaciones del esquema Postman y está diseñada para interactuar con el backend en la URL base `{{base_url}}`.
+Blacklist Service API es un microservicio que permite gestionar una lista negra global de correos electrónicos. Este servicio facilita a los sistemas internos la consulta sobre si un email está en la lista negra y la capacidad de agregar nuevos emails. Además, maneja adecuadamente los errores relacionados con la autenticación y el formato de los correos electrónicos. La API está diseñada bajo un modelo RESTful, exponiendo múltiples endpoints para su integración con otros sistemas.
 
-## Configuración de Postman
+## Arquitectura:
+Este microservicio sigue los principios de microservicios modernos, proporcionando un API centralizado y autónomo. La autenticación se realiza mediante Bearer Tokens, lo que asegura que solo los sistemas autorizados pueden acceder y modificar la lista negra. La información se persiste en una base de datos relacional, recomendándose el uso de AWS RDS para una gestión escalable y segura.
 
-Para comenzar a utilizar la API, hemos proporcionado la [**Colección de Postman: Lista Negra API.postman_collection.json**](https://github.com/lesmesl/MISW-4301-Cloud-Architecture/blob/main/lista_negra.postman_collection.json), que incluye las definiciones de los endpoints y ejemplos de solicitudes. Además, hemos creado un archivo de [**Environment**](https://github.com/lesmesl/MISW-4301-Cloud-Architecture/blob/main/Environment%20backend%20Cloud.postman_environment.json) para gestionar variables como la URL base y el token de autenticación.
+### Ver soportes de Documentación: 
 
-Consulte el [**Workspace de Colecciones Postman: Lista Negra API**](https://www.postman.com/workspace/lista-negra-api/workspace).
+    * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
+    * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
 
-## Endpoints de la API
+## Autenticación:
+Exceptuando el endpoint de Health Check, todas las solicitudes requieren un Bearer Token. Para las pruebas, se utilizan los siguientes tokens:
 
-### Agregar Email a la Lista Negra
-* **Agregar Email**: Permite agregar un correo electrónico a la lista negra global.
+- Token válido: `token-super-secreto`
+- Token inválido: `error`
+
+El token debe ser incluido en el encabezado **Authorization** de las solicitudes, por ejemplo:
+`Authorization: Bearer token-super-secreto`
+
+## Endpoints Documentados:
+
+### Health Check (GET)
+
+- **Descripción**: Verifica si el servicio de listas negras está operativo.
+- **Endpoint**: `http://localhost:3000/blacklists/ping`
+- **Método**: GET
+- **Autenticación**: No requerida.
+- **Parámetros**: Ninguno.
+
+#### Respuesta esperada:
+- **200 OK**: El servicio está en funcionamiento.
+
+#### Ejemplo de Respuesta: pong
+
+
+---
+
+### Reset Database (POST)
+
+- **Descripción**: Permite restablecer la base de datos de la lista negra a su estado inicial. Es una operación crítica que debe usarse con cuidado, ya que eliminará todos los registros actuales de la lista negra.
+- **Endpoint**: `http://localhost:3000/blacklists/reset`
 - **Método**: POST
-- **URL**: `{{base_url}}/blacklists`
-- **Cuerpo de la solicitud**:
-  ```json
-  {
-    "email": "example@example.com",
-    "app_uuid": "e41a3f68-e52c-4d12-8f99-e2a12e73f72a",
-    "blocked_reason": "Reclamación de spam"
-  }
+- **Autenticación**: Requiere Bearer Token.
+- **Parámetros**: Ninguno.
 
+#### Respuesta esperada:
+- **200 OK**: Base de datos restablecida.
 
-* Autenticación: Bearer Token (usar el token obtenido al iniciar sesión).
-
-### Consultar Email en la Lista Negra
-* **Consultar Email**: Este endpoint permite verificar si un correo electrónico está en la lista negra.
-
-* **Método: GET**
-* **URL**: {{base_url}}/blacklists/{{email}}
-* **Autenticación**: Bearer Token.
-
-* **Autenticación de Usuario**
-* **Iniciar Sesión**: Autentica al usuario y devuelve un token JWT.
-* **Método: POST**
-* **URL**: {{base_url}}/api/auth/login
-* **Cuerpo de la solicitud:**
+#### Ejemplo de Respuesta Exitosa:
+```json
 {
-  "user": "usuario",
-  "password": "contraseña"
+    "msg": "Todos los datos fueron eliminados"
 }
+```
+* Ejemplo de Respuesta de Error: 401 Unauthorized: Token is missing or invalid.
+```json
+{
+    "msg": "Token is missing or invalid"
+}
+```
 
-* Al iniciar sesión, capturamos el token de la respuesta y lo asignamos a la variable de entorno token en Postman para su uso en futuras solicitudes.
+### Agregar Email a la Lista Negra (POST)
 
-### Pruebas con Postman
-Todas las pruebas de la API se realizaron con Postman, utilizando el archivo de colección y el entorno configurado. Hemos validado la funcionalidad completa de los endpoints a través de pruebas automatizadas y manuales. Además, hemos documentado los casos de uso más importantes y proporcionamos los siguientes recursos para facilitar la configuración:
+* Descripción: Crea una nueva entrada en la lista negra proporcionando un correo electrónico y otros detalles.
+* Endpoint: http://localhost:3000/blacklists
+* Método: POST
+* Autenticación: Requiere Bearer Token.
 
-### Variables de Entorno
-Utilizamos variables de entorno en Postman para facilitar las pruebas y permitir la reutilización de las mismas solicitudes en diferentes entornos (desarrollo, pruebas y producción). Las principales variables son:
+* Parámetros:
+  * email (String): Email del cliente a agregar.
+  * app_uuid (String): UUID de la aplicación que realiza la solicitud.
+  * blocked_reason (String): Motivo por el cual el email es agregado (opcional, máx. 255 caracteres).
 
-### Pruebas y Validaciones
+* Respuesta esperada:
+  * 201 Created: Email añadido exitosamente.
+  * 409 Conflict: El email ya está en la lista negra.
+  * 400 Bad Request: Formato inválido del email o parámetros faltantes.
 
-### Video de Demostración
-Hemos creado un [video de demostración](https://www.youtube.com/watch?v=video_id) que muestra cómo utilizar los endpoints, realizar las pruebas en Postman y validar los resultados obtenidos de la API.
+* Ejemplo de Cuerpo de Solicitud:
 
-La API REST para la gestión de la lista negra de correos electrónicos fue desarrollada y probada exitosamente.
-Todos los endpoints funcionan según lo esperado y están documentados en Postman.
-Se utilizó JWT para la autenticación, garantizando la seguridad en las solicitudes que modifican la lista negra.
-Las pruebas fueron validadas utilizando un entorno de desarrollo y una infraestructura desplegada en AWS Elastic Beanstalk.
+```json
+{
+  "email": "testemail@example.com",
+  "app_uuid": "123e4567-e89b-12d3-a456-426614174000",
+  "blocked_reason": "Suspicious activity"
+}
+```
+
+* Ejemplo de Respuesta Exitosa:
+```json
+{
+    "message": "Blacklist entry successfully registered."
+}
+```
+### Consultar Email en Lista Negra (GET)
+* Descripción: Obtiene detalles de un correo electrónico en la lista negra.
+Endpoint: http://localhost:3000/blacklists/testemail@example.com
+* Método: GET
+* Autenticación: Requiere Bearer Token.
+* Parámetros: Ninguno.
+* Respuesta esperada:
+  * 200 OK: Email encontrado en la lista negra.
+* Ejemplo de Respuesta Exitosa:
+```json
+{
+    "found": true,
+    "reason": "Suspicious activity"
+}
+```
+* Ejemplo de Respuesta de Error: 401 Unauthorized: Token is missing or invalid
+```json
+{
+    "message": "Token is missing or invalid!"
+}
+```
+### Agregar Email Duplicado a la Lista Negra (POST)
+* Descripción: Intenta agregar un correo electrónico que ya ha sido añadido previamente a la lista negra.
+* Endpoint: http://localhost:3000/blacklists
+* Método: POST
+* Autenticación: Requiere Bearer Token.
+* Respuesta esperada: 409 Conflict: El email ya existe en la lista negra.
+* Ejemplo de Respuesta de Error:
+`The email is already blacklisted`
+
+### Email con Formato Inválido (POST)
+* Descripción: Intenta agregar un email con un formato inválido a la lista negra global.
+* Endpoint: http://localhost:3000/blacklists
+* Método: POST
+* Autenticación: Requiere Bearer Token.
+* Cuerpo de la Solicitud (Formato inválido):
+```json
+{
+  "email": "example.com",
+  "app_uuid": "123e4567-e89b-12d3-a456-426614174000",
+  "blocked_reason": "Suspicious activity"
+}
+```
+* Respuesta esperada: 400 Bad Request: El email enviado no tiene un formato válido.
+* Ejemplo de Respuesta de Error: Invalid parameters
+
+### Consultar Email No Existente en Lista Negra (GET)
+* Descripción: Consulta si un email no registrado está en la lista negra.
+* Endpoint: http://localhost:3000/blacklists/noexist@example.com
+* Método: GET
+* Autenticación: Requiere Bearer Token.
+* Respuesta esperada: 200 OK: Email no encontrado en la lista negra.
+* Ejemplo de Respuesta Exitosa:
+```json
+{
+    "found": false,
+    "reason": "El correo electrónico no se encuentra en la lista negra."
+}
+```
+
+### Email con Formato Inválido en Consulta (GET)
+* Descripción: Intenta consultar un email con un formato inválido en la lista negra.
+* Endpoint: http://localhost:3000/blacklists/example.com
+* Método: GET
+* Autenticación: Requiere Bearer Token.
+* Respuesta esperada: 500 INTERNAL SERVER ERROR
+* Ejemplo de Respuesta de Error:
+```json
+{
+    "email": "Not a valid email address."
+}
+```
