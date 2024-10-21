@@ -176,14 +176,6 @@ En este proyecto se probaron cuatro estrategias de despliegue diferentes, todas 
 3. **Rolling with Additional Batch**: Similar al despliegue rolling, pero se lanzaron instancias adicionales para asegurar capacidad continua durante la actualización.
 4. **Inmutable**: Se crearon nuevas instancias EC2 para el despliegue. Una vez comprobada su estabilidad, las instancias anteriores fueron eliminadas.
 
-
-##  Desarrollo e Implementación
-
-
-## Despliegue y Sustentación
-
-
-
 ## Gestión de Cambios 
 | ID  | Tipo          | Cambio                                             | Impacto                                           | Decisión                                             |
 |-----|---------------|----------------------------------------------------|---------------------------------------------------|------------------------------------------------------|
