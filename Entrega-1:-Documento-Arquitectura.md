@@ -166,8 +166,8 @@ Para el almacenamiento persistente, usamos **AWS RDS** con el motor **PostgreSQL
 6. Finalmente, la respuesta es enviada de vuelta al usuario a través del ELB, garantizando un flujo eficiente de información.
 
 #### Documentación en Postman de la API REST**
-    * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion**](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
-    * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
+* [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion**](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
+* [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
 
 #### Estrategias de Despliegue
 
