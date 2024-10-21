@@ -33,12 +33,12 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 #### Entregables:
 * **Microservicio desarrollado con funcionalidades básicas implementadas.**
   * **Backend REST funcional para la gestión de la lista negra**
-    - [Página WIKI Proyecto Entrega 1 – Documento: Despliegue Manual de un Microservicio sobre un Servicio de Plataforma como Servicio (PaaS)](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-Entrega-1-%E2%80%93-Documento:-Despliegue-Manual-de-un-Microservicio-sobre-un-Servicio-de-Plataforma-como-Servicio-(PaaS))
-    - [Código del Microservicio](https://github.com/lesmesl/DevOps_08/tree/main/src)
-    - [Video de demostración del Proyecto - API + Postman + Despliegue Manual AWS](https://youtu.be/3lnxuC3pQtI)
+    - [**Página WIKI Proyecto Entrega 1 – Documento: Despliegue Manual de un Microservicio sobre un Servicio de Plataforma como Servicio (PaaS)**](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-Entrega-1-%E2%80%93-Documento:-Despliegue-Manual-de-un-Microservicio-sobre-un-Servicio-de-Plataforma-como-Servicio-(PaaS))
+    - [**Código del Microservicio**](https://github.com/lesmesl/DevOps_08/tree/main/src)
+    - [**Video de demostración del Proyecto - API + Postman + Despliegue Manual AWS**](https://youtu.be/3lnxuC3pQtI)
 
   * Documentación en Postman de la API REST
-    * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
+    * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion**](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
     * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
 
 
