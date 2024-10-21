@@ -9,8 +9,6 @@
 | Irina Sinning      | i.sinning@uniandes.edu.co      |
 | Camilo Lesmes      | c.lesmesl@uniandes.edu.co      | 
 
-## Videos de sustentación
-https://youtu.be/3lnxuC3pQtI
 
 ## Reuniones de Trabajo
 Las reuniones de trabajo establecidas son:
@@ -35,9 +33,9 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 #### Entregables:
 * **Microservicio desarrollado con funcionalidades básicas implementadas.**
   * **Backend REST funcional para la gestión de la lista negra**
-    - [Página WIKI Proyecto Entrega 1 - ](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-Entrega-1-%E2%80%93-Documento:-Despliegue-Manual-de-un-Microservicio-sobre-un-Servicio-de-Plataforma-como-Servicio-(PaaS))
+    - [Página WIKI Proyecto Entrega 1 – Documento: Despliegue Manual de un Microservicio sobre un Servicio de Plataforma como Servicio (PaaS)](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-Entrega-1-%E2%80%93-Documento:-Despliegue-Manual-de-un-Microservicio-sobre-un-Servicio-de-Plataforma-como-Servicio-(PaaS))
     - [Código del Microservicio](https://github.com/lesmesl/DevOps_08/tree/main/src)
-    - [Video de demostración del Proyecto - API + Postman + Despliegue Manual AWS]()
+    - [Video de demostración del Proyecto - API + Postman + Despliegue Manual AWS](https://youtu.be/3lnxuC3pQtI)
 
   * Documentación en Postman de la API REST
     * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
@@ -48,4 +46,6 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
     * [**Página Wiki - Entrega 1 - Documento de Arquitectura**](https://github.com/lesmesl/DevOps_08/wiki/Entrega-1:-Documento-Arquitectura)
 
 
-* [**Manual de configuración del despliegue en AWS**](https://github.com/user-attachments/files/17452459/tutorial-deployt-devops08.pdf)
+* **Documentos Sustentación PDF Entrega 1**
+  * 
+
