@@ -56,3 +56,37 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 1 - API + Postman + Despliegue Manual AWS**](https://youtu.be/3lnxuC3pQtI)
+
+### Semanas 3 - 4: Entrega 2 - Despliegue del Microservicio en AWS + Integración Continua (CI)
+
+#### Entregables:
+
+* **Microservicio Actualizado + Integración Continua**
+
+* **Documentos Sustentación PDF Entrega 2**
+  * [**Proyecto 1 entrega 2 – Documento Integración Continua.pdf**]()
+  * [**Proyecto 1 entrega 2 - Documentación de Pruebas unitarias.pdf**]()
+  * [**Proyecto 1 entrega 2 - AWS CodeBuild.pdf**]()
+  * [**Proyecto 1 entrega 2 - AWS CodePipeline.pdf**]()
+  * [**Proyecto 1 entrega 2 - Repositorio documentación y video.pdf**]()
+
+  * **Backend REST funcional para la gestión de la lista negra + Integración Continua**
+    - [**Página WIKI Proyecto Entrega 2 – Documento: Integración Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto-1-Entrega-2-%E2%80%93-Documento-%E2%80%93-Integraci%C3%B3n-Continua-(CI))
+    - [**Código del Microservicio Actualizado**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
+    - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
+    * [**Pagina de la WIKI - Pruebas Unitarias**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Documentaci%C3%B3n-de-Pruebas-Unitarias-del-Microservicio-de-Lista-Negra)
+
+  * **Configuracion del Pipeline de Integración Continua (CI)**
+    * [**Escenarios de Pruebas Unitarias para cada EndPoint**]()
+    * [**Configuracion del Proceso de Construcción/Build Sobre AWS CodeBuild**]()
+    * **Archivos de configuracion en el repositorio para construcción de artefactos**
+      * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
+    * [**Configuracion del Pipeline para ejecución automática con commit**]()
+
+  * **Pipelines**
+    * [**Pipeline de Integración Continua Exitoso**]()
+    * [**Pipeline de Integración Continua fallido**]()
+
+
+  * **Video Sustentación**
+    - [**Video Sustentación del Proyecto Entrega 2 - Integración Continua **]()
