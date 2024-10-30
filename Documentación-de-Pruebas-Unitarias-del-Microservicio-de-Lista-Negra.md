@@ -325,7 +325,7 @@ pytest --cov=src --cov-report=term-missing --cov-fail-under=70
 
 **Resultado de Cobertura:**
 
-*![Cobertura de Codigo](https://github.com/user-attachments/assets/34e44942-0916-4f98-80a3-5ab9ab1f2b19)
+*![Cobertura de Codigo](https://github.com/user-attachments/assets/7ffa964d-a6b9-4cb8-baa4-f0d0dd21f1d4)
 
 
 La cobertura de código está por encima del umbral mínimo requerido del 70%, asegurando que la mayoría del código ha sido probado.
