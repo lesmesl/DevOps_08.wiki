@@ -56,6 +56,7 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 1 - API + Postman + Despliegue Manual AWS**](https://youtu.be/3lnxuC3pQtI)
+________________________________________________________
 
 ### Semanas 3 - 4: Entrega 2 - Despliegue del Microservicio en AWS + Integración Continua (CI)
 
@@ -64,11 +65,10 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 * **Microservicio Actualizado + Integración Continua**
 
 * **Documentos Sustentación PDF Entrega 2**
-  * [**Proyecto 1 entrega 2 – Documento Integración Continua.pdf**]()
-  * [**Proyecto 1 entrega 2 - Documentación de Pruebas unitarias.pdf**]()
-  * [**Proyecto 1 entrega 2 - AWS CodeBuild.pdf**](https://github.com/user-attachments/files/17603920/DeployDevops08.-.AWS.CodeBuild.pdf)
-  * [**Proyecto 1 entrega 2 - AWS CodePipeline.pdf**]()
-  * [**Proyecto 1 entrega 2 - Repositorio documentación y video.pdf**]()
+  * [**Proyecto 1 entrega 2 - Documento - AWS CodeBuild.pdf**](https://github.com/user-attachments/files/17603920/DeployDevops08.-.AWS.CodeBuild.pdf)
+  * [**Proyecto 1 entrega 2 - Documento - AWS CodePipeline.pdf**](https://github.com/user-attachments/files/17604157/Proyecto.1_Entrega.2_Documento_DeployDevops08.-.AWS.CodePipeline.pdf)
+    * [**Proyecto 1 entrega 2 - AWS CodePipeline - Imagen Proceso Exitoso**](https://github.com/user-attachments/assets/32195c87-07b8-48da-8e6a-51f2d38f9583)
+  * [**Proyecto 1 entrega 2 - Documento- Repositorio documentación y video.pdf**]()
 
   * **Backend REST funcional para la gestión de la lista negra + Integración Continua**
     - [**Página WIKI Proyecto Entrega 2 – Documento: Integración Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto-1-Entrega-2-%E2%80%93-Documento-%E2%80%93-Integraci%C3%B3n-Continua-(CI))
@@ -77,11 +77,8 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
     * [**Pagina de la WIKI - Pruebas Unitarias**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Documentaci%C3%B3n-de-Pruebas-Unitarias-del-Microservicio-de-Lista-Negra)
 
   * **Configuracion del Pipeline de Integración Continua (CI)**
-    * [**Escenarios de Pruebas Unitarias para cada EndPoint**]()
-    * [**Configuracion del Proceso de Construcción/Build Sobre AWS CodeBuild**]()
     * **Archivos de configuracion en el repositorio para construcción de artefactos**
       * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
-    * [**Configuracion del Pipeline para ejecución automática con commit**]()
 
   * **Pipelines**
     * [**Pipeline de Integración Continua Exitoso**]()
