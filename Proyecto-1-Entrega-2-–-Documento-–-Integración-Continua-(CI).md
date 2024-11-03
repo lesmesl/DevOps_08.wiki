@@ -52,6 +52,11 @@ Configuramos un pipeline en AWS CodePipeline para automatizar la ejecución del 
 
 ## Ejecución de Pipelines
 
+* **Documentos Sustentación PDF Entrega 2**
+  * [**Proyecto 1 entrega 2 - Documento - AWS CodeBuild.pdf**](https://github.com/user-attachments/files/17609382/Proyecto.1_Entrega.2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF.con.Proceso.Exitoso_Fallido.pdf)
+  * [**Proyecto 1 entrega 2 - Documento - AWS CodePipeline.pdf**](https://github.com/user-attachments/files/17604157/Proyecto.1_Entrega.2_Documento_DeployDevops08.-.AWS.CodePipeline.pdf)
+
+
 ### Pipeline Exitoso
 
 **Descripción:**
@@ -109,3 +114,10 @@ Introducimos un error intencional en una función para provocar que una prueba u
 El pipeline detectó eficazmente el error y previno la integración de código con defectos, demostrando la importancia de las pruebas automatizadas en el CI.
 
 ## Enlaces a Recursos
+
+- [**README**](https://github.com/lesmesl/DevOps_08/blob/main/README.md)
+- [**WIKI**](https://github.com/lesmesl/DevOps_08/wiki)
+- [**Diseño de Arquitectura**](https://github.com/lesmesl/DevOps_08/wiki/Entrega-1:-Documento-Arquitectura)
+- [**Código General de Aplicación**](https://github.com/lesmesl/DevOps_08/tree/main/src)
+- [**Sustentaciones en Video**](https://github.com/lesmesl/DevOps_08/wiki/Sustentaciones-en-Video-%E2%80%90-Entregas)
+
