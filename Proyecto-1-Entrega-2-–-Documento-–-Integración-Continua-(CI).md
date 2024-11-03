@@ -13,7 +13,7 @@ En esta segunda entrega del proyecto, hemos implementado un pipeline de Integrac
 Hemos desarrollado pruebas unitarias para cada uno de los endpoints de nuestra API. Las pruebas se encuentran en el directorio src/tests y están implementadas utilizando pytest. Cubren tanto casos exitosos como fallidos, incluyendo:
 
 ### Creación de entradas en la lista negra (POST /blacklists):
-* Caso exitoso.
+* Creación de registro en lista negra.
 * Parámetros inválidos.
 * Email ya registrado.
 * Autenticación incorrecta.
@@ -65,13 +65,22 @@ Realizamos un commit con código que pasa todas las pruebas unitarias. El pipeli
 
 **Capturas de Pantalla:**
 
+* ![Captura de Proceso](https://github.com/user-attachments/assets/f263aa58-8dd1-4111-abb0-f2da6ff59002)
 
 
 * **AWS CodePipeline:** Muestra todas las etapas completadas exitosamente.
+   * [Proyecto 1_Entrega 2_Documento_DeployDevops08 - AWS CodePipeline.pdf](https://github.com/user-attachments/files/17609284/Proyecto.1_Entrega.2_Documento_DeployDevops08.-.AWS.CodePipeline.pdf)
+   * ![Codepipeline](https://github.com/user-attachments/assets/56c20de1-887c-411c-a97d-18aa857a3dc7)
+   * ![Proyecto 1_Entrega 2_Documento_Imagen de CodePipeline Exitoso](https://github.com/user-attachments/assets/e5fe2fde-48ac-43ea-8a73-db1c5f06ebdd)
 
+* **AWS CodeBuild:*
 
-* **AWS CodeBuild:** Muestra los registros de la ejecución de las pruebas y la generación del artefacto.
+  * Muestra los registros de la ejecución de las pruebas y la generación del artefacto.
+    * ![image](https://github.com/user-attachments/assets/d2c9c270-c778-487d-93e0-e235ea5bba8a)
+    * [BuildExitoso](https://github.com/user-attachments/assets/31cecbea-c2cb-4e1d-9cf8-84e1ced2a358)
+    * [Proyecto 1_Entrega 2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF](https://github.com/user-attachments/files/17609207/Proyecto.1_Entrega.2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF.con.Proceso.Exitoso_Fallido.pdf)
 
+ 
 
 **Observaciones:**
 
@@ -90,7 +99,9 @@ Introducimos un error intencional en una función para provocar que una prueba u
 
 
 **Capturas de Pantalla:**
-
+* ![BuildFallando](https://github.com/user-attachments/assets/d8728443-7c7c-4728-b649-b329d33e1382)
+* [BuildFallido](https://github.com/user-attachments/assets/505f7134-172c-45ae-9631-c71b0ed892b6)
+* [Proyecto 1_Entrega 2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF](https://github.com/user-attachments/files/17609207/Proyecto.1_Entrega.2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF.con.Proceso.Exitoso_Fallido.pdf)
 * **AWS CodePipeline:** Muestra el fallo en la etapa de Build.
 * **AWS CodeBuild:**  Muestra los registros detallados del error en las pruebas unitarias.
 
@@ -99,30 +110,4 @@ Introducimos un error intencional en una función para provocar que una prueba u
 
 El pipeline detectó eficazmente el error y previno la integración de código con defectos, demostrando la importancia de las pruebas automatizadas en el CI.
 
-### Conclusiones
-
-* La implementación del pipeline de Integración Continua ha permitido:
-
-* Automatizar la validación del código: Las pruebas unitarias se ejecutan en cada commit, asegurando que los cambios no introducen errores.
-
-* Mejorar la calidad del software: Al detectar problemas de manera temprana, podemos corregirlos antes de que afecten a ambientes productivos.
-
-* Facilitar la colaboración en el equipo: Todos los miembros están al tanto del estado del código y pueden confiar en la estabilidad de la rama master.
-
-**Desafíos enfrentados:**
-
-Configuración de variables de entorno: Fue necesario manejar adecuadamente las variables sensibles y asegurarse de que estuvieran disponibles durante el build.
-
-Integración con servicios de AWS: Aprender y configurar correctamente AWS CodeBuild y CodePipeline requirió investigación y pruebas.
-
-**Aprendizajes:**
-
-La importancia de un buen diseño de pruebas unitarias que cubran tanto casos exitosos como fallidos.
-Cómo los pipelines de CI/CD fortalecen las prácticas DevOps y mejoran la eficiencia del desarrollo.
-
-
-
 ## Enlaces a Recursos
-[Repositorio en GitHub]()
-[Documentación de AWS CodeBuild]()
-[Documentación de AWS CodePipeline]()
