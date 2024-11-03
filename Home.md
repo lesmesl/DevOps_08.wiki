@@ -86,4 +86,4 @@ ________________________________________________________
       * [**Build Fallido**](https://github.com/user-attachments/assets/521530b9-ab25-471c-b4d0-18ee7ef47582)
 
   * **Video Sustentación**
-    - [**Video Sustentación del Proyecto Entrega 2 - Integración Continua**]()
+    - [**Video Sustentación del Proyecto Entrega 2 - Integración Continua**](https://youtu.be/zuRMEmAWBXI)
