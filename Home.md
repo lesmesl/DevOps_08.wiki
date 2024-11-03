@@ -65,7 +65,7 @@ ________________________________________________________
 * **Microservicio Actualizado + Integración Continua**
 
 * **Documentos Sustentación PDF Entrega 2**
-  * [**Proyecto 1 entrega 2 - Documento - AWS CodeBuild.pdf**](https://github.com/user-attachments/files/17603920/DeployDevops08.-.AWS.CodeBuild.pdf)
+  * [**Proyecto 1 entrega 2 - Documento - AWS CodeBuild.pdf**](https://github.com/user-attachments/files/17609382/Proyecto.1_Entrega.2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF.con.Proceso.Exitoso_Fallido.pdf)
   * [**Proyecto 1 entrega 2 - Documento - AWS CodePipeline.pdf**](https://github.com/user-attachments/files/17604157/Proyecto.1_Entrega.2_Documento_DeployDevops08.-.AWS.CodePipeline.pdf)
     * [**Proyecto 1 entrega 2 - AWS CodePipeline - Imagen Proceso Exitoso**](https://github.com/user-attachments/assets/32195c87-07b8-48da-8e6a-51f2d38f9583)
   * [**Proyecto 1 entrega 2 - Documento- Repositorio documentación y video.pdf**]()
@@ -81,9 +81,10 @@ ________________________________________________________
       * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
 
   * **Pipelines**
-    * [**Pipeline de Integración Continua Exitoso**]()
-    * [**Pipeline de Integración Continua fallido**]()
-
+    * **Pipeline de Integración Continua Exitoso**
+      * [Exitoso](https://github.com/user-attachments/assets/220ffc8b-cc41-45c9-b4bd-381c13063315)
+    * **Pipeline de Integración Continua fallido**
+      * [Fallido](https://github.com/user-attachments/assets/521530b9-ab25-471c-b4d0-18ee7ef47582)
 
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 2 - Integración Continua**]()
