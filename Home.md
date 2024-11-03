@@ -67,7 +67,7 @@ ________________________________________________________
 * **Documentos Sustentación PDF Entrega 2**
   * [**Proyecto 1 entrega 2 - Documento - AWS CodeBuild.pdf**](https://github.com/user-attachments/files/17609382/Proyecto.1_Entrega.2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF.con.Proceso.Exitoso_Fallido.pdf)
   * [**Proyecto 1 entrega 2 - Documento - AWS CodePipeline.pdf**](https://github.com/user-attachments/files/17604157/Proyecto.1_Entrega.2_Documento_DeployDevops08.-.AWS.CodePipeline.pdf)
-    * [**Proyecto 1 entrega 2 - AWS CodePipeline - Imagen Proceso Exitoso**](https://github.com/user-attachments/assets/32195c87-07b8-48da-8e6a-51f2d38f9583)
+    * [**Proyecto 1 entrega 2 - AWS CodePipeline - Imagen Proceso Exitoso**](https://github.com/user-attachments/assets/ffc7f72c-ea94-4924-9897-dc32e1a8c66c)
 
   * **Backend REST funcional para la gestión de la lista negra + Integración Continua**
     - [**Página WIKI Proyecto Entrega 2 – Documento: Integración Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto-1-Entrega-2-%E2%80%93-Documento-%E2%80%93-Integraci%C3%B3n-Continua-(CI))
