@@ -81,9 +81,9 @@ ________________________________________________________
 
   * **Pipelines**
     * **Pipeline de Integración Continua Exitoso**
-      * [Exitoso](https://github.com/user-attachments/assets/220ffc8b-cc41-45c9-b4bd-381c13063315)
+      * [**Build Exitoso**](https://github.com/user-attachments/assets/220ffc8b-cc41-45c9-b4bd-381c13063315)
     * **Pipeline de Integración Continua fallido**
-      * [Fallido](https://github.com/user-attachments/assets/521530b9-ab25-471c-b4d0-18ee7ef47582)
+      * [**Build Fallido**](https://github.com/user-attachments/assets/521530b9-ab25-471c-b4d0-18ee7ef47582)
 
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 2 - Integración Continua**]()
