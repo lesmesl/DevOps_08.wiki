@@ -69,18 +69,15 @@ Realizamos un commit con código que pasa todas las pruebas unitarias. El pipeli
 
 
 * **AWS CodePipeline:** Muestra todas las etapas completadas exitosamente.
-   * [Proyecto 1_Entrega 2_Documento_DeployDevops08 - AWS CodePipeline.pdf](https://github.com/user-attachments/files/17609284/Proyecto.1_Entrega.2_Documento_DeployDevops08.-.AWS.CodePipeline.pdf)
+   * [**Proyecto 1_Entrega 2_Documento_DeployDevops08 - AWS CodePipeline.pdf**](https://github.com/user-attachments/files/17609284/Proyecto.1_Entrega.2_Documento_DeployDevops08.-.AWS.CodePipeline.pdf)
    * ![Codepipeline](https://github.com/user-attachments/assets/56c20de1-887c-411c-a97d-18aa857a3dc7)
    * ![Proyecto 1_Entrega 2_Documento_Imagen de CodePipeline Exitoso](https://github.com/user-attachments/assets/e5fe2fde-48ac-43ea-8a73-db1c5f06ebdd)
 
-* **AWS CodeBuild:*
-
-  * Muestra los registros de la ejecución de las pruebas y la generación del artefacto.
+* **AWS CodeBuild:**
+    * [Proyecto 1_Entrega 2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF](https://github.com/user-attachments/files/17609207/Proyecto.1_Entrega.2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF.con.Proceso.Exitoso_Fallido.pdf)
+    * Muestra los registros de la ejecución de las pruebas y la generación del artefacto.
     * ![image](https://github.com/user-attachments/assets/d2c9c270-c778-487d-93e0-e235ea5bba8a)
     * [BuildExitoso](https://github.com/user-attachments/assets/31cecbea-c2cb-4e1d-9cf8-84e1ced2a358)
-    * [Proyecto 1_Entrega 2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF](https://github.com/user-attachments/files/17609207/Proyecto.1_Entrega.2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF.con.Proceso.Exitoso_Fallido.pdf)
-
- 
 
 **Observaciones:**
 
@@ -99,11 +96,12 @@ Introducimos un error intencional en una función para provocar que una prueba u
 
 
 **Capturas de Pantalla:**
-* ![BuildFallando](https://github.com/user-attachments/assets/d8728443-7c7c-4728-b649-b329d33e1382)
-* [BuildFallido](https://github.com/user-attachments/assets/505f7134-172c-45ae-9631-c71b0ed892b6)
-* [Proyecto 1_Entrega 2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF](https://github.com/user-attachments/files/17609207/Proyecto.1_Entrega.2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF.con.Proceso.Exitoso_Fallido.pdf)
-* **AWS CodePipeline:** Muestra el fallo en la etapa de Build.
-* **AWS CodeBuild:**  Muestra los registros detallados del error en las pruebas unitarias.
+  * ![BuildFallando](https://github.com/user-attachments/assets/d8728443-7c7c-4728-b649-b329d33e1382)
+  * [**BuildFallido**](https://github.com/user-attachments/assets/505f7134-172c-45ae-9631-c71b0ed892b6)
+
+  * **AWS CodePipeline:** Muestra el fallo en la etapa de Build.
+  * **AWS CodeBuild:**  Muestra los registros detallados del error en las pruebas unitarias.
+    * [**Proyecto 1_Entrega 2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF**](https://github.com/user-attachments/files/17609207/Proyecto.1_Entrega.2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF.con.Proceso.Exitoso_Fallido.pdf)
 
 
 * **Observaciones:**
