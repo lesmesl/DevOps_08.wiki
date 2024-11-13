@@ -87,3 +87,10 @@ ________________________________________________________
 
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 2 - Integración Continua**](https://youtu.be/zuRMEmAWBXI)
+
+
+### Semanas 5 - 6: Entrega 3 - Despliegue del Microservicio en AWS Fargate + Integración Continua (CI) + Entrega Continua (CD)
+
+#### Entregables:
+
+* **Microservicio Actualizado + Integración Continua + Entrega Continua**
