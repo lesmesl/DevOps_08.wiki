@@ -94,3 +94,30 @@ ________________________________________________________
 #### Entregables:
 
 * **Microservicio Actualizado + Integración Continua + Entrega Continua**
+* **Documentos Sustentación PDF Entrega 3**
+  * [**Proyecto 1 entrega 3 - Documento - AWS Fargate.pdf**]()
+  * [**Proyecto 1 entrega 3 - Documento - AWS CodeBuild.pdf**]()
+  * [**Proyecto 1 entrega 3 - Documento - AWS CodePipeline.pdf**]()
+  * [**Proyecto 1 entrega 3 - Documento - AWS Deploy.pdf**]()
+
+  * **Backend REST funcional para la gestión de la lista negra + Integración Continua + Entrega Continua**
+    - [**Página WIKI Proyecto Entrega 3 – Documento: Entrega Continua**]()
+    - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
+
+  * **Configuracion del Pipeline de Integración Continua (CI)**
+    * **Archivos de configuracion en el repositorio para construcción de artefactos**
+      * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
+
+  * **Configuracion del Pipeline de Entrega Continua (CD)**
+    * **Archivos de configuracion en el repositorio para despliegue continuo**
+      * [**Archivo .yml**]()
+
+  * **Pipelines**
+    * **Pipeline de Integración Continua Exitoso**
+      * [**  Exitoso**]()
+    * **Pipeline de Integración Continua fallido**
+      * [**  Fallido**]()
+
+  * **Video Sustentación**
+    - [**Video Sustentación del Proyecto Entrega 3 - Entrega continua**]()
+
