@@ -109,13 +109,20 @@ ________________________________________________________
     * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
 
 
+  * **Configuracion de plataformas de contenedores**
+    * **Archivos de configuracion en el repositorio para construcción de imágenes de contenedores - Fargate**
+      * [**Archivo aspec.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/appspec.json) 
+      * [**Archivo taskdef.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/taskdef.json)
+      * [**Validación de microservicio funcional**]()
+
+
   * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
-    * **Archivos de configuracion en el repositorio para construcción de artefactos**
+    * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua **
       * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
     * **Archivos de configuracion en el repositorio para despliegue continuo**
       * [**Archivo appspec.yml**]()
     * **Archivos de configuracion en el repositorio para contenedor**
-      * [**Archivo Dockerfile**]()
+
 
   * **Pipelines**
     * **Pipeline de Integración Continua Fallido**
