@@ -79,11 +79,11 @@ ________________________________________________________
 ### Semanas 5 - 6: Entrega 3 - Despliegue del Microservicio en AWS Fargate + Integración Continua (CI) + Entrega Continua (CD)
 #### Entregables:
 * **Microservicio Actualizado + Integración Continua + Entrega Continua**
-* **Documentos Sustentación PDF Entrega 3**
-  * [**Proyecto 1 entrega 3 - Documento - AWS Fargate.pdf**](https://github.com/user-attachments/files/17791218/AWS.Fargate.Configuracion.pdf)
-  * [**Proyecto 1 entrega 3 - Documento - AWS CodeBuild.pdf**]()
-  * [**Proyecto 1 entrega 3 - Documento - AWS Deploy.pdf**]()
-  * [**Proyecto 1 entrega 3 - Documento - AWS CodePipeline.pdf**]()
+  * **Documentos Sustentación PDF Entrega 3**
+    * [**Proyecto 1 entrega 3 - Documento - AWS Fargate.pdf**](https://github.com/user-attachments/files/17791218/AWS.Fargate.Configuracion.pdf)
+    * [**Proyecto 1 entrega 3 - Documento - AWS CodeBuild.pdf**]()
+    * [**Proyecto 1 entrega 3 - Documento - AWS Deploy.pdf**]()
+    * [**Proyecto 1 entrega 3 - Documento - AWS CodePipeline.pdf**]()
 
   * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD)**
     - [**Página WIKI Proyecto Entrega 3 – Documento: Entrega Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto--1-entrega-3-%E2%80%93-Documento:-Entrega-Continua-(CD))
