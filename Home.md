@@ -88,6 +88,7 @@ ________________________________________________________
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 2 - Integración Continua**](https://youtu.be/zuRMEmAWBXI)
 
+________________________________________________________
 
 ### Semanas 5 - 6: Entrega 3 - Despliegue del Microservicio en AWS Fargate + Integración Continua (CI) + Entrega Continua (CD)
 
@@ -101,7 +102,7 @@ ________________________________________________________
   * [**Proyecto 1 entrega 3 - Documento - AWS Deploy.pdf**]()
 
   * **Backend REST funcional para la gestión de la lista negra + Integración Continua + Entrega Continua**
-    - [**Página WIKI Proyecto Entrega 3 – Documento: Entrega Continua**]()
+    - [**Página WIKI Proyecto Entrega 3 – Documento: Entrega Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto--1-entrega-3-%E2%80%93-Documento:-Entrega-Continua-(CD))
     - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
 
   * **Configuracion del Pipeline de Integración Continua (CI)**
