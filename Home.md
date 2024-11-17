@@ -108,29 +108,32 @@ ________________________________________________________
     * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion**](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
     * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
 
-
-  * **Configuracion de plataformas de contenedores**
+  * **Configuracion de plataformas de contenedores - AWS Fargate**
+    * **Aplicación en ejecución sobre AWS Fargate accesible vía Postman**
+      * [**URL del microservicio desplegado en AWS Fargate**]()
+      * [**Evidencia de Pruebas Exitosas con Postman**]()
     * **Archivos de configuracion en el repositorio para construcción de imágenes de contenedores - Fargate**
       * [**Archivo aspec.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/appspec.json) 
       * [**Archivo taskdef.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/taskdef.json)
-      * [**Validación de microservicio funcional**]()
+
 
 
   * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
-    * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua **
+    * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua**
       * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
     * **Archivos de configuracion en el repositorio para despliegue continuo**
       * [**Archivo appspec.yml**]()
     * **Archivos de configuracion en el repositorio para contenedor**
+      * [**Archivo Dockerfile**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Dockerfile)
 
 
   * **Pipelines**
     * **Pipeline de Integración Continua Fallido**
       * [**IC Fallido**]()
     * **Pipeline de Integración Continua Exitoso + Entrega Continua Exitoso**
-      * [** IC Exitoso + CD Exitoso**]()
+      * [**IC Exitoso + CD Exitoso**]()
     * **Pipeline de Integración Continua Exitoso + Entrega Continua Fallido**
-      * [** IC Exitoso + CD Fallido**]()
+      * [**IC Exitoso + CD Fallido**]()
 
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 3 - Entrega continua**]()
