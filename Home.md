@@ -26,12 +26,9 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
 - [**Sustentaciones en Video**](https://github.com/lesmesl/DevOps_08/wiki/Sustentaciones-en-Video-%E2%80%90-Entregas)
 
 ## Documentación Páginas de la Wiki del Proyecto
-
 ### Semanas 1 – 2: Entrega 1 - Despliegue Manual del Microservicio en AWS
-
 #### Entregables:
 * **Microservicio desarrollado con funcionalidades básicas implementadas.**
-
 * **Documentos Sustentación PDF Entrega 1**
   * [**Proyecto 1 entrega 1 - Manual de despliegue.pdf**](https://github.com/user-attachments/files/17454917/Proyecto.1.entrega.1.-.Manual.de.despliegue.pdf)
   * [**Proyecto 1 entrega 1 - API Postman documentación.pdf**](https://github.com/user-attachments/files/17454918/Proyecto.1.entrega.1.-.API.Postman.documentacion.pdf)
@@ -41,59 +38,46 @@ El flujo de trabajo para el desarrollo del microservicio se encuentra documentad
   * [**Proyecto 1 entrega 1 - Documento de estrategía 3 - política deployment rolling batch.pdf**](https://github.com/user-attachments/files/17454923/Proyecto.1.entrega.1.-.Documento.de.estrategia.3.-.politica.deployment.rolling.batch.pdf)
   * [**Proyecto 1 entrega 1 - Documento de estrategía 4 - política Deployment inmutable.pdf**](https://github.com/user-attachments/files/17455042/Proyecto.1.entrega.1.-.Documento.de.estrategia.4.-.politica.Deployment.inmutable.pdf)
   *  [**Proyecto 1 entrega 1 - Repositorio documentación y video.pdf**](https://github.com/user-attachments/files/17454928/Proyecto.1.entrega.1.-.Respositorio.documentacion.y.video.pdf)
-
   * **Backend REST funcional para la gestión de la lista negra**
     - [**Página WIKI Proyecto Entrega 1 – Documento: Despliegue Manual de un Microservicio sobre un Servicio de Plataforma como Servicio (PaaS)**](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-Entrega-1-%E2%80%93-Documento:-Despliegue-Manual-de-un-Microservicio-sobre-un-Servicio-de-Plataforma-como-Servicio-(PaaS))
     - [**Código del Microservicio**](https://github.com/lesmesl/DevOps_08/tree/main/src)
     - [**Video de demostración del Proyecto - API + Postman + Despliegue Manual AWS**](https://youtu.be/3lnxuC3pQtI)
-
   * **Documentación en Postman de la API REST**
     * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion**](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
     * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
-
   * **Arquitectura de la Aplicación**
     * [**Página Wiki - Entrega 1 - Documento de Arquitectura**](https://github.com/lesmesl/DevOps_08/wiki/Entrega-1:-Documento-Arquitectura)
-
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 1 - API + Postman + Despliegue Manual AWS**](https://youtu.be/3lnxuC3pQtI)
 ________________________________________________________
 
 ### Semanas 3 - 4: Entrega 2 - Despliegue del Microservicio en AWS + Integración Continua (CI)
-
 #### Entregables:
-
 * **Microservicio Actualizado + Integración Continua**
-
 * **Documentos Sustentación PDF Entrega 2**
   * [**Proyecto 1 entrega 2 - Documento - AWS CodeBuild.pdf**](https://github.com/user-attachments/files/17609382/Proyecto.1_Entrega.2_Documento_DeployDevops08_-_AWS_CodeBuild_PDF.con.Proceso.Exitoso_Fallido.pdf)
   * [**Proyecto 1 entrega 2 - Documento - AWS CodePipeline.pdf**](https://github.com/user-attachments/files/17604157/Proyecto.1_Entrega.2_Documento_DeployDevops08.-.AWS.CodePipeline.pdf)
     * [**Proyecto 1 entrega 2 - AWS CodePipeline - Imagen Proceso Exitoso**](https://github.com/user-attachments/assets/ffc7f72c-ea94-4924-9897-dc32e1a8c66c)
-
   * **Backend REST funcional para la gestión de la lista negra + Integración Continua**
     - [**Página WIKI Proyecto Entrega 2 – Documento: Integración Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto-1-Entrega-2-%E2%80%93-Documento-%E2%80%93-Integraci%C3%B3n-Continua-(CI))
     - [**Código del Microservicio Actualizado**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
     - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
     * [**Pagina de la WIKI - Pruebas Unitarias**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Documentaci%C3%B3n-de-Pruebas-Unitarias-del-Microservicio-de-Lista-Negra)
-
   * **Configuracion del Pipeline de Integración Continua (CI)**
     * **Archivos de configuracion en el repositorio para construcción de artefactos**
       * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
-
   * **Pipelines**
     * **Pipeline de Integración Continua Exitoso**
       * [**Build Exitoso**](https://github.com/user-attachments/assets/220ffc8b-cc41-45c9-b4bd-381c13063315)
     * **Pipeline de Integración Continua fallido**
       * [**Build Fallido**](https://github.com/user-attachments/assets/521530b9-ab25-471c-b4d0-18ee7ef47582)
-
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 2 - Integración Continua**](https://youtu.be/zuRMEmAWBXI)
 
 ________________________________________________________
 
 ### Semanas 5 - 6: Entrega 3 - Despliegue del Microservicio en AWS Fargate + Integración Continua (CI) + Entrega Continua (CD)
-
 #### Entregables:
-
 * **Microservicio Actualizado + Integración Continua + Entrega Continua**
 * **Documentos Sustentación PDF Entrega 3**
   * [**Proyecto 1 entrega 3 - Documento - AWS Fargate.pdf**](https://github.com/user-attachments/files/17791218/AWS.Fargate.Configuracion.pdf)
@@ -116,8 +100,6 @@ ________________________________________________________
       * [**Archivo aspec.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/appspec.json) 
       * [**Archivo taskdef.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/taskdef.json)
 
-
-
   * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
     * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua**
       * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
@@ -125,7 +107,6 @@ ________________________________________________________
       * [**Archivo appspec.yml**]()
     * **Archivos de configuracion en el repositorio para contenedor**
       * [**Archivo Dockerfile**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Dockerfile)
-
 
   * **Pipelines**
     * **Pipeline de Integración Continua Fallido**
