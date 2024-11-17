@@ -96,28 +96,34 @@ ________________________________________________________
 
 * **Microservicio Actualizado + Integración Continua + Entrega Continua**
 * **Documentos Sustentación PDF Entrega 3**
-  * [**Proyecto 1 entrega 3 - Documento - AWS Fargate.pdf**]()
+  * [**Proyecto 1 entrega 3 - Documento - AWS Fargate.pdf**](https://github.com/user-attachments/files/17791218/AWS.Fargate.Configuracion.pdf)
   * [**Proyecto 1 entrega 3 - Documento - AWS CodeBuild.pdf**]()
-  * [**Proyecto 1 entrega 3 - Documento - AWS CodePipeline.pdf**]()
   * [**Proyecto 1 entrega 3 - Documento - AWS Deploy.pdf**]()
+  * [**Proyecto 1 entrega 3 - Documento - AWS CodePipeline.pdf**]()
 
-  * **Backend REST funcional para la gestión de la lista negra + Integración Continua + Entrega Continua**
+  * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD)**
     - [**Página WIKI Proyecto Entrega 3 – Documento: Entrega Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto--1-entrega-3-%E2%80%93-Documento:-Entrega-Continua-(CD))
     - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
+    - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
+    * [**Workspace de Colecciones Postman: Lista Negra API Postman + Documentacion**](https://www.postman.com/material-geoscientist-13340023/devops-08/collection/ex3pdbl/blacklist-service-api?action=share&creator=30444108)
+    * [**Código de Colecciones Postman: Blacklist.json**](https://github.com/lesmesl/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
 
-  * **Configuracion del Pipeline de Integración Continua (CI)**
+
+  * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
     * **Archivos de configuracion en el repositorio para construcción de artefactos**
       * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
-
-  * **Configuracion del Pipeline de Entrega Continua (CD)**
     * **Archivos de configuracion en el repositorio para despliegue continuo**
-      * [**Archivo .yml**]()
+      * [**Archivo appspec.yml**]()
+    * **Archivos de configuracion en el repositorio para contenedor**
+      * [**Archivo Dockerfile**]()
 
   * **Pipelines**
-    * **Pipeline de Integración Continua Exitoso**
-      * [**  Exitoso**]()
-    * **Pipeline de Integración Continua fallido**
-      * [**  Fallido**]()
+    * **Pipeline de Integración Continua Fallido**
+      * [**IC Fallido**]()
+    * **Pipeline de Integración Continua Exitoso + Entrega Continua Exitoso**
+      * [** IC Exitoso + CD Exitoso**]()
+    * **Pipeline de Integración Continua Exitoso + Entrega Continua Fallido**
+      * [** IC Exitoso + CD Fallido**]()
 
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 3 - Entrega continua**]()
