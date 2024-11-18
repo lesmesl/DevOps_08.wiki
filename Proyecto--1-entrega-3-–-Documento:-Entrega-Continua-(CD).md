@@ -158,7 +158,47 @@ Implementamos un pipeline automatizado utilizando **AWS CodePipeline**, permitie
 - **Estado en CodeDeploy:** Confirmamos que la aplicación está corriendo correctamente y el despliegue fue exitoso.
 
 ## Enlaces a Recursos
+* **Microservicio Actualizado + Integración Continua + Entrega Continua**
+  * **Documentos Sustentación PDF Entrega 3**
+    * [**Proyecto 1 entrega 3 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf**](https://github.com/user-attachments/files/17794431/Proyecto.1.Entrega.3.-.AWS.Fargate.-.AWS.CodeCommit.-.AWS.CodeBuild.-.AWS.CodePipeline.-.AWS.CodeDeploy.pdf)
 
+
+  * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD)**
+    - [**Página WIKI Proyecto Entrega 3 – Documento: Entrega Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto--1-entrega-3-%E2%80%93-Documento:-Entrega-Continua-(CD))
+    - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
+    - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
+    * [**Workspace de Colecciones Postman: Lista Negra API Postman Actualización**](https://blue-station-32150.postman.co/workspace/038a15bb-1801-4e03-a3ef-d92eb8e09b7e/collection/30632007-9b3d1715-a529-41fd-9c5a-cdce87c6e4f7)
+    * [**Código de Colecciones Postman: Actualización**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
+ 
+ * **Configuracion de plataformas de contenedores - AWS Fargate**
+    * **Aplicación en ejecución sobre AWS Fargate accesible vía Postman**
+      * **URL del microservicio desplegado en AWS Fargate** 
+        * **devops-08-load-balancer-158818589.us-east-1.elb.amazonaws.co** 
+      * [**Evidencia del Deploy en AWS Fargate**](https://github.com/user-attachments/assets/c6b4389e-f4dd-4015-8e95-69e1df9dfbb5)
+      * [**Evidencia de Pruebas Exitosas con Postman**](https://github.com/user-attachments/assets/8728be07-3bf3-4f1d-93f6-dfbf90d4760a)
+
+
+  * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
+    * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua - Despliegue continuo**
+      * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
+      * [**Archivo appspec.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/appspec.json) 
+      * [**Archivo taskdef.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/taskdef.json)
+      * [**Archivo configuracion de appspec.json y taskdef.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/feature/ci_cd_fargate/imagedefinitions.json)
+      * [**Archivo Dockerfile**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Dockerfile)
+
+  * **Pipelines**
+    * **Pipeline de Integración Continua Fallido**
+      * [**IC Fallido**](https://github.com/user-attachments/assets/461d1feb-be1d-46c5-a55c-107008dfb979)
+    * **Pipeline de Integración Continua Exitoso + Entrega Continua Exitoso**
+      * [**IC Exitoso + CD Exitoso**](https://github.com/user-attachments/assets/19fe6459-2aa8-4011-b544-0f1c4922201e)
+        * [**IC Exitoso**](https://github.com/user-attachments/assets/78213f91-440e-4780-82e1-4c75e58c6622)
+        * [**IC Exitoso + CD Exitoso**](https://github.com/user-attachments/assets/d70faad3-ba9d-401b-aa38-91d80d693634)
+    * **Pipeline de Integración Continua Exitoso + Entrega Continua Fallido**
+      * [**IC Exitoso + CD Fallido**](https://github.com/user-attachments/assets/51ec8bd3-8fa6-425f-8600-d2ce3920181c)
+
+
+  * **Video Sustentación**
+    - [**Video Sustentación del Proyecto Entrega 3 - Entrega continua**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ESsjKZERFRZHplKRwGHg-DIB1JDjklQA3bnxvRgLpYPAkg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rkh5xT)
 
 
 La implementación del despliegue en AWS Fargate y la configuración del pipeline de CI/CD nos ha permitido automatizar y agilizar el proceso de entrega de nuestro microservicio. Al integrar pruebas automatizadas y despliegues controlados, garantizamos la calidad del software y reducimos el riesgo de introducir errores en producción. Los desafíos encontrados durante esta entrega nos permitieron mejorar nuestras habilidades en la gestión de servicios en la nube y prácticas DevOps.
