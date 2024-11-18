@@ -80,7 +80,8 @@ ________________________________________________________
 #### Entregables:
 * **Microservicio Actualizado + Integración Continua + Entrega Continua**
   * **Documentos Sustentación PDF Entrega 3**
-    * [**Proyecto 1 entrega 3 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf**]()
+    * [**Proyecto 1 entrega 3 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf**](https://github.com/user-attachments/files/17794431/Proyecto.1.Entrega.3.-.AWS.Fargate.-.AWS.CodeCommit.-.AWS.CodeBuild.-.AWS.CodePipeline.-.AWS.CodeDeploy.pdf)
+
 
   * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD)**
     - [**Página WIKI Proyecto Entrega 3 – Documento: Entrega Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto--1-entrega-3-%E2%80%93-Documento:-Entrega-Continua-(CD))
@@ -109,11 +110,12 @@ ________________________________________________________
       * [**IC Fallido**](https://github.com/user-attachments/assets/461d1feb-be1d-46c5-a55c-107008dfb979)
     * **Pipeline de Integración Continua Exitoso + Entrega Continua Exitoso**
       * [**IC Exitoso + CD Exitoso**](https://github.com/user-attachments/assets/19fe6459-2aa8-4011-b544-0f1c4922201e)
-        * [IC Exitoso](https://github.com/user-attachments/assets/78213f91-440e-4780-82e1-4c75e58c6622)
+        * [**IC Exitoso**](https://github.com/user-attachments/assets/78213f91-440e-4780-82e1-4c75e58c6622)
+        * [**IC Exitoso + CD Exitoso**](https://github.com/user-attachments/assets/d70faad3-ba9d-401b-aa38-91d80d693634)
     * **Pipeline de Integración Continua Exitoso + Entrega Continua Fallido**
       * [**IC Exitoso + CD Fallido**](https://github.com/user-attachments/assets/51ec8bd3-8fa6-425f-8600-d2ce3920181c)
 
 
   * **Video Sustentación**
-    - [**Video Sustentación del Proyecto Entrega 3 - Entrega continua**]()
+    - [**Video Sustentación del Proyecto Entrega 3 - Entrega continua**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ESsjKZERFRZHplKRwGHg-DIB1JDjklQA3bnxvRgLpYPAkg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rkh5xT)
 
