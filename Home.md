@@ -106,11 +106,12 @@ ________________________________________________________
 
   * **Pipelines**
     * **Pipeline de Integración Continua Fallido**
-      * [**IC Fallido**]()
+      * [**IC Fallido**](https://github.com/user-attachments/assets/461d1feb-be1d-46c5-a55c-107008dfb979)
     * **Pipeline de Integración Continua Exitoso + Entrega Continua Exitoso**
       * [**IC Exitoso + CD Exitoso**]()
     * **Pipeline de Integración Continua Exitoso + Entrega Continua Fallido**
-      * [**IC Exitoso + CD Fallido**]()
+      * [**IC Exitoso + CD Fallido**](https://github.com/user-attachments/assets/51ec8bd3-8fa6-425f-8600-d2ce3920181c)
+
 
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 3 - Entrega continua**]()
