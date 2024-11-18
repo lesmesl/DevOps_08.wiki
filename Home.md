@@ -80,32 +80,27 @@ ________________________________________________________
 #### Entregables:
 * **Microservicio Actualizado + Integración Continua + Entrega Continua**
   * **Documentos Sustentación PDF Entrega 3**
-    * [**Proyecto 1 entrega 3 - Documento - AWS Fargate.pdf**]()
-    * [**Proyecto 1 entrega 3 - Documento - AWS CodeBuild.pdf**]()
-    * [**Proyecto 1 entrega 3 - Documento - AWS Deploy.pdf**]()
-    * [**Proyecto 1 entrega 3 - Documento - AWS CodePipeline.pdf**]()
+    * [**Proyecto 1 entrega 3 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf**]()
 
   * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD)**
     - [**Página WIKI Proyecto Entrega 3 – Documento: Entrega Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto--1-entrega-3-%E2%80%93-Documento:-Entrega-Continua-(CD))
     - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
     - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
     * [**Workspace de Colecciones Postman: Lista Negra API Postman Actualización**]()
-    * [**Código de Colecciones Postman: Actualización**]()
-  * **Configuracion de plataformas de contenedores - AWS Fargate**
+    * [**Código de Colecciones Postman: Actualización**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
+ 
+ * **Configuracion de plataformas de contenedores - AWS Fargate**
     * **Aplicación en ejecución sobre AWS Fargate accesible vía Postman**
       * [**URL del microservicio desplegado en AWS Fargate**](devops-08-load-balancer-158818589.us-east-1.elb.amazonaws.com)
+      * [**Evidencia del Deploy en AWS Fargate](https://github.com/user-attachments/assets/c6b4389e-f4dd-4015-8e95-69e1df9dfbb5)
       * [**Evidencia de Pruebas Exitosas con Postman**]()
 
-    * **Archivos de configuracion en el repositorio para construcción de imágenes de contenedores - Fargate**
-      * [**Archivo aspec.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/appspec.json) 
-      * [**Archivo taskdef.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/taskdef.json)
-
   * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
-    * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua**
+    * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua - Despliegue continuo**
       * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
-    * **Archivos de configuracion en el repositorio para despliegue continuo**
-      * [**Archivo appspec.yml**]()
-    * **Archivos de configuracion en el repositorio para contenedor**
+      * [**Archivo appspec.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/appspec.json) 
+      * [**Archivo taskdef.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/taskdef.json)
+      * [**Archivo configuracion de appspec.json y taskdef.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/feature/ci_cd_fargate/imagedefinitions.json)
       * [**Archivo Dockerfile**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Dockerfile)
 
   * **Pipelines**
