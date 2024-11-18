@@ -92,7 +92,7 @@ ________________________________________________________
  * **Configuracion de plataformas de contenedores - AWS Fargate**
     * **Aplicación en ejecución sobre AWS Fargate accesible vía Postman**
       * [**URL del microservicio desplegado en AWS Fargate**](devops-08-load-balancer-158818589.us-east-1.elb.amazonaws.com)
-      * [**Evidencia del Deploy en AWS Fargate](https://github.com/user-attachments/assets/c6b4389e-f4dd-4015-8e95-69e1df9dfbb5)
+      * [**Evidencia del Deploy en AWS Fargate**](https://github.com/user-attachments/assets/c6b4389e-f4dd-4015-8e95-69e1df9dfbb5)
       * [**Evidencia de Pruebas Exitosas con Postman**]()
 
   * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
