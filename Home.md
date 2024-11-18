@@ -108,7 +108,8 @@ ________________________________________________________
     * **Pipeline de Integración Continua Fallido**
       * [**IC Fallido**](https://github.com/user-attachments/assets/461d1feb-be1d-46c5-a55c-107008dfb979)
     * **Pipeline de Integración Continua Exitoso + Entrega Continua Exitoso**
-      * [**IC Exitoso + CD Exitoso**]()
+      * [**IC Exitoso + CD Exitoso**](https://github.com/user-attachments/assets/19fe6459-2aa8-4011-b544-0f1c4922201e)
+        * [IC Exitoso](https://github.com/user-attachments/assets/78213f91-440e-4780-82e1-4c75e58c6622)
     * **Pipeline de Integración Continua Exitoso + Entrega Continua Fallido**
       * [**IC Exitoso + CD Fallido**](https://github.com/user-attachments/assets/51ec8bd3-8fa6-425f-8600-d2ce3920181c)
 
