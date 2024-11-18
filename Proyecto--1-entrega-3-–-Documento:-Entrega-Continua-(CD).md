@@ -25,7 +25,7 @@ En esta tercera entrega del proyecto, hemos implementado el despliegue de nuestr
 - **Despliegue del microservicio en AWS Fargate**, accesible vía Postman.
 - **Configuración de un pipeline de CI/CD** que integra AWS CodeBuild, AWS CodeDeploy y AWS CodePipeline.
 - **Ejecución y documentación de pipelines exitosos y fallidos**, incluyendo evidencias y resultados de pruebas.
-- **Repositorio de código fuente en GitHub** bajo el usuario [lesmesl/DevOps_08](https://github.com/lesmesl/DevOps_08).
+- **Repositorio de código fuente en GitHub** bajo el usuario [a-rodriguez-c/DevOps_08](https://github.com/a-rodriguez-c/DevOps_08).
 
 ## Configuración del Despliegue del Microservicio en AWS Fargate
 
@@ -120,23 +120,6 @@ En esta tercera entrega del proyecto, hemos implementado el despliegue de nuestr
 - **Registro de Logs con CloudWatch**:
 
   - Configuramos la definición de tarea para enviar los logs de la aplicación a **AWS CloudWatch Logs**, facilitando el monitoreo y depuración.
-
-### Desafíos Superados
-
-- **Problemas de Autenticación con ECR**:
-
-  - **Desafío**: Inicialmente, no podíamos autenticar Docker con ECR.
-  - **Solución**: Actualizamos la AWS CLI a la última versión y verificamos los permisos de nuestro usuario IAM.
-
-- **Configuración del Balanceador de Carga**:
-
-  - **Desafío**: El ALB no redirigía correctamente el tráfico a las tareas de ECS.
-  - **Solución**: Ajustamos las reglas de enrutamiento y configuramos correctamente los health checks en el ALB.
-
-- **Permisos de Seguridad**:
-
-  - **Desafío**: Las solicitudes HTTP eran bloqueadas por las reglas de seguridad.
-  - **Solución**: Modificamos el grupo de seguridad para permitir tráfico entrante en el puerto 80 desde nuestras direcciones IP.
 
 ## Configuración del Pipeline con Entregas Continuas
 
