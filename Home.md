@@ -86,14 +86,15 @@ ________________________________________________________
     - [**Página WIKI Proyecto Entrega 3 – Documento: Entrega Continua**](https://github.com/a-rodriguez-c/DevOps_08/wiki/Proyecto--1-entrega-3-%E2%80%93-Documento:-Entrega-Continua-(CD))
     - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
     - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
-    * [**Workspace de Colecciones Postman: Lista Negra API Postman Actualización**]()
+    * [**Workspace de Colecciones Postman: Lista Negra API Postman Actualización**](https://blue-station-32150.postman.co/workspace/038a15bb-1801-4e03-a3ef-d92eb8e09b7e/collection/30632007-9b3d1715-a529-41fd-9c5a-cdce87c6e4f7)
     * [**Código de Colecciones Postman: Actualización**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
  
  * **Configuracion de plataformas de contenedores - AWS Fargate**
     * **Aplicación en ejecución sobre AWS Fargate accesible vía Postman**
       * [**URL del microservicio desplegado en AWS Fargate**](devops-08-load-balancer-158818589.us-east-1.elb.amazonaws.com)
       * [**Evidencia del Deploy en AWS Fargate**](https://github.com/user-attachments/assets/c6b4389e-f4dd-4015-8e95-69e1df9dfbb5)
-      * [**Evidencia de Pruebas Exitosas con Postman**]()
+      * [**Evidencia de Pruebas Exitosas con Postman**](https://github.com/user-attachments/assets/8728be07-3bf3-4f1d-93f6-dfbf90d4760a)
+
 
   * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
     * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua - Despliegue continuo**
