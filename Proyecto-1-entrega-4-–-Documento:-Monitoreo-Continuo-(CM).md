@@ -1,6 +1,6 @@
 # Proyecto 1 entrega 4 – Documento: Monitoreo Continuo (CM)
 
-En esta cuarta entrega, se integró **New Relic** como herramienta de monitoreo continuo (CM) para garantizar la observabilidad y el desempeño del microservicio desplegado en **AWS Fargate**. El objetivo principal fue implementar configuraciones avanzadas de monitoreo y análisis en entornos de producción, evaluando métricas críticas como tiempos de respuesta, índice Apdex, y registros de errores, además de establecer alertas proactivas para la detección temprana de problemas. Este informe describe en detalle las configuraciones realizadas, los análisis de monitoreo y las conclusiones clave derivadas del proyecto.
+En esta cuarta entrega, se integró **New Relic** como herramienta de monitoreo continuo (CM) para garantizar la observabilidad y el desempeño del microservicio desplegado en **AWS Fargate**. El objetivo principal fue implementar configuraciones avanzadas de monitoreo y análisis en entornos de producción, evaluando métricas críticas como tiempos de respuesta, índice Apdex, y registros de errores, además de establecer alertas proactivas para la detección temprana de problemas. 
 
 ## Objetivos
 
