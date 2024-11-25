@@ -120,3 +120,73 @@ ________________________________________________________
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 3 - Entrega continua**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ESsjKZERFRZHplKRwGHg-DIB1JDjklQA3bnxvRgLpYPAkg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rkh5xT)
 
+
+
+________________________________________________________
+
+### Semanas 7 - 8: Entrega 4 - Despliegue del Microservicio en AWS Fargate + Integración Continua (CI) + Entrega Continua (CD) + Monitoreo Continuo(CM)
+#### Entregables:
+* **Microservicio Actualizado + Integración Continua + Entrega Continua + Monitoreo Continuo**
+  * **Documentos Sustentación PDF Entrega 4**
+    * [**Proyecto 1 entrega 4 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf**]()
+    * [**Proyecto 1 entrega 4 - Documento - New Relic Configuración.pdf**]()
+    * [**Proyecto 1 entrega 4 - Documento - New Relic Analisis de Capacidades y Monitoreo.pdf**]()
+
+  * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD) + Monitoreo Continuo(CM)**
+    - [**Página WIKI Proyecto Entrega 4  – Documento: Monitoreo Continuo (CM)**]()
+    - [**Página WIKI Proyecto Entrega 4  – Documento: Analisis de Capacidades y Monitoreo**]()
+    - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
+    - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
+    * [**Workspace de Colecciones Postman: Lista Negra API Postman Actualización**](https://blue-station-32150.postman.co/workspace/038a15bb-1801-4e03-a3ef-d92eb8e09b7e/collection/30632007-9b3d1715-a529-41fd-9c5a-cdce87c6e4f7)
+    * [**Código de Colecciones Postman: Actualización**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
+ 
+ * **Configuracion de plataformas de contenedores - AWS Fargate**
+    * **Aplicación en ejecución sobre AWS Fargate accesible vía Postman**
+      * **URL del microservicio desplegado en AWS Fargate** 
+        * **devops-08-load-balancer-158818589.us-east-1.elb.amazonaws.co** 
+      * [**Evidencia del Deploy en AWS Fargate**]()
+      * [**Evidencia de Pruebas Exitosas con Postman**]()
+
+  * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
+    * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua - Despliegue continuo**
+      * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
+      * [**Archivo appspec.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/appspec.json) 
+      * [**Archivo taskdef.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/taskdef.json)
+      * [**Archivo imagedefinitions.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/feature/ci_cd_fargate/imagedefinitions.json)
+      * [**Archivo Dockerfile**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Dockerfile)
+
+  * **Configuracion de Monitoreo Continuo (CM)**
+    * **Archivos de configuracion de New Relic**
+      * [**newrelic-config.yml**]()
+      * [**Configuración del Agente de New Relic en el Microservicio**]()
+      * [**Evidencia de Eventos desde el Entorno Cloud en New Relic**]()
+
+  * **Evidencias de Pipelines y New Relic**
+    * **Pipeline de Integración Continua Exitoso + Entrega Continuo Exitoso**
+      * [**IC Exitoso + CD Exitoso**]()
+    * **Configuración y Capturas de New Relic**
+      * [**Cuenta de New Relic**]()
+      * [**Configuracion de New Relic en el repositorio del proyecto**]()
+      * [**Verificacion de que los eventos lleguen a New Relic desde el ambiente de desarrollo**]()
+      * [**Despliegue con Pipeline CI/CD sobre AWS Fargate y verificar que los evento lleguen a New Relic desde el ambiente Cloud**]()
+      * [**Dashboard de New Relic**]()
+      * [**Tiempo de respuesta de los servicios**]()
+      * [**Tiempo de respuesta de la DB**]()
+      * [**Monitoreo del Apdex**]()      
+      * [**Registro de errores en los servicios**]()
+      * [**Configuración de Alertas y Alarmas**]()
+
+  * Documentación de Analisis y Capacidades de Monitoreo -  Pruebas de Stress 
+    * **Capacidades de Monitoreo del Desempeño a nivel de la Aplicación**
+      * * [**Tiempo de Respuesta de servicios**]()
+      * * [**Tiempo de Respuesta de la Base de Datos**]()
+    * **Capacidades de Monitoreo del Apdex**
+      * * [**Análisis del Apdex**]()
+    * **Capacidades de capacidades de Registro y Monitoreo de errores a nivel de Aplicación**
+      * * [**Errores Registrados en New Relic**]()
+    * **Capacidades de Configuración de Alertas**
+      * * [**Alertas Configuradas en New Relic**]()
+
+  * **Video Sustentación**
+    - [**Video Sustentación del Proyecto Entrega 4 - Monitoreo Continuo**]()
+
