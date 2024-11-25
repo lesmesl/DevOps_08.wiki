@@ -178,14 +178,14 @@ ________________________________________________________
 
   * Documentación de Analisis y Capacidades de Monitoreo -  Pruebas de Stress 
     * **Capacidades de Monitoreo del Desempeño a nivel de la Aplicación**
-      * * [**Tiempo de Respuesta de servicios**]()
-      * * [**Tiempo de Respuesta de la Base de Datos**]()
+      * [**Tiempo de Respuesta de servicios**]()
+      * [**Tiempo de Respuesta de la Base de Datos**]()
     * **Capacidades de Monitoreo del Apdex**
-      * * [**Análisis del Apdex**]()
+      * [**Análisis del Apdex**]()
     * **Capacidades de capacidades de Registro y Monitoreo de errores a nivel de Aplicación**
-      * * [**Errores Registrados en New Relic**]()
+      * [**Errores Registrados en New Relic**]()
     * **Capacidades de Configuración de Alertas**
-      * * [**Alertas Configuradas en New Relic**]()
+      * [**Alertas Configuradas en New Relic**]()
 
   * **Video Sustentación**
     - [**Video Sustentación del Proyecto Entrega 4 - Monitoreo Continuo**]()
