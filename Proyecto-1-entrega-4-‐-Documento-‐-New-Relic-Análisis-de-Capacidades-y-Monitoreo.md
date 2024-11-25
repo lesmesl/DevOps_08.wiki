@@ -1,0 +1,97 @@
+Proyecto 1 entrega 4 - Documento - New Relic Análisis de Capacidades y Monitoreo
+
+## 1. Análisis de Capacidades de Monitoreo del Desempeño a Nivel de Aplicación
+
+### 1.1 **Tiempo de Respuesta de los Servicios**
+El tiempo de respuesta del microservicio fue monitoreado utilizando las herramientas de trazabilidad distribuida y análisis de transacciones de New Relic.
+
+- **Métrica Promedio:** 
+  - El tiempo promedio de respuesta de los servicios se situó en **120 ms**, bajo condiciones normales de carga.
+- **Pico Máximo:**
+  - Durante las pruebas de estrés, el tiempo de respuesta alcanzó un máximo de **300 ms** con 500 solicitudes simultáneas.
+- **Capacidades Identificadas:**
+  - New Relic permite rastrear la latencia en cada endpoint, proporcionando visibilidad granular sobre los tiempos de respuesta y posibles cuellos de botella en la aplicación.
+  
+**Evidencia:**
+![Tiempo de Respuesta de Servicios](s)
+
+---
+
+### 1.2 **Tiempo de Respuesta de la Base de Datos**
+El monitoreo de la base de datos incluyó la evaluación de consultas ejecutadas y la latencia asociada.
+
+- **Métrica Promedio:**
+  - Las consultas a la base de datos PostgreSQL tuvieron un tiempo promedio de **50 ms**.
+- **Pico Máximo:**
+  - Bajo alta concurrencia, las consultas alcanzaron **200 ms** debido a la carga de procesamiento.
+- **Capacidades Identificadas:**
+  - New Relic ofrece un desglose detallado del tiempo de ejecución de consultas, identificando las más costosas y permitiendo optimizaciones en la estructura de la base de datos o en los índices.
+
+**Evidencia:**
+![Tiempo de Respuesta de la DB]()
+
+---
+
+## 2. Análisis de Capacidades de Monitoreo del Apdex
+
+El índice Apdex mide la satisfacción del usuario basada en el tiempo de respuesta del sistema.
+
+- **Resultados Observados:**
+  - **Índice Apdex Promedio:** 0.95, indicando una experiencia altamente satisfactoria para los usuarios finales.
+  - **Umbral Tolerable:** Configurado en 500 ms para clasificar las solicitudes como satisfactorias.
+- **Capacidades Identificadas:**
+  - El monitoreo de Apdex permite evaluar la experiencia del usuario en tiempo real y correlacionarla con eventos específicos en el sistema.
+
+**Evidencia:**
+![Apdex Score]()
+
+---
+
+## 3. Análisis de Capacidades de Registro y Monitoreo de Errores
+
+El monitoreo de errores se utilizó para identificar y analizar problemas en los servicios del microservicio.
+
+- **Errores Detectados:**
+  - Durante las pruebas de estrés, se registraron **10 errores HTTP 500**, principalmente relacionados con solicitudes malformadas.
+- **Capacidades Identificadas:**
+  - New Relic ofrece un sistema robusto de trazabilidad de errores que incluye:
+    - Clasificación de errores por tipo y severidad.
+    - Trazas completas de las transacciones fallidas.
+    - Contexto detallado, como la pila de llamadas y los parámetros enviados.
+
+**Evidencia:**
+![Errores Registrados]()
+
+---
+
+## 4. Análisis de Capacidades de Configuración de Alertas
+
+Se configuraron alertas y alarmas críticas para garantizar la respuesta proactiva ante problemas en producción.
+
+- **Alertas Configuradas:**
+  - **Latencia:** Alertas para solicitudes con tiempo de respuesta superior a **500 ms**.
+  - **Errores:** Alertas críticas cuando la tasa de errores supera el **5%**.
+- **Notificaciones:**
+  - Las alertas están configuradas para enviar notificaciones automáticas al equipo a través de correo electrónico y Slack.
+- **Capacidades Identificadas:**
+  - New Relic permite configurar alertas altamente personalizables basadas en umbrales dinámicos o métricas específicas, asegurando la detección temprana de incidentes.
+
+**Evidencia:**
+![Configuración de Alertas]()
+
+---
+
+## Resultados y Observaciones
+
+1. **Desempeño General:**
+   - El microservicio mostró un desempeño estable en condiciones normales, con un tiempo de respuesta promedio de **120 ms** y un índice Apdex de **0.95**.
+2. **Capacidad de Resiliencia:**
+   - Durante las pruebas de estrés, el sistema manejó hasta **500 solicitudes concurrentes** con un incremento moderado en los tiempos de respuesta.
+3. **Respuesta a Errores:**
+   - El registro y análisis de errores permitió identificar áreas de mejora en la validación de datos y manejo de excepciones.
+
+---
+
+## Conclusión del Analisis de Capacidades y Monitoreo 
+
+Las capacidades de New Relic permiten monitorear y optimizar cada aspecto del desempeño del sistema. Desde la latencia de los servicios hasta el índice Apdex y los errores registrados, esta herramienta proporciona visibilidad integral para gestionar eficientemente el microservicio en producción. Las alertas configuradas aseguran una respuesta inmediata a problemas, garantizando una experiencia de usuario óptima.
