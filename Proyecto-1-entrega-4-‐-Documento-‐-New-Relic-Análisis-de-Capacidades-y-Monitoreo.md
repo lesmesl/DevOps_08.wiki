@@ -6,7 +6,13 @@ Proyecto 1 entrega 4 - Documento - New Relic Análisis de Capacidades y Monitore
 El tiempo de respuesta del microservicio fue monitoreado utilizando las herramientas de trazabilidad distribuida y análisis de transacciones de New Relic.
 
 - **Métrica Promedio:** 
-  - El tiempo promedio de respuesta de los servicios se situó en **120 ms**, bajo condiciones normales de carga.
+Resultados
+Tiempo de Respuesta Promedio:
+GET /blacklists/ping: 129 ms
+POST /blacklists: 2358 ms
+GET /blacklists/[testemail@example.com](mailto:testemail@example.com): 115 ms
+Tasa de Errores: 3%
+
 - **Pico Máximo:**
   - Durante las pruebas de estrés, el tiempo de respuesta alcanzó un máximo de **300 ms** con 500 solicitudes simultáneas.
 - **Capacidades Identificadas:**
