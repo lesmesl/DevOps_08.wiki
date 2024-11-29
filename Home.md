@@ -161,7 +161,7 @@ ________________________________________________________
 
   * **Evidencias de Pipelines y New Relic**
     * **Pipeline de Integración Continua Exitoso + Entrega Continuo Exitoso**
-      * [**IC Exitoso + CD Exitoso**]()
+      * [**IC Exitoso + CD Exitoso**](https://github.com/user-attachments/assets/87161bbc-52aa-4975-88f8-92408ac95fab)
     * **Configuración y Capturas de New Relic**
       * [**Cuenta de New Relic**](https://github.com/user-attachments/assets/2bde67f0-00f1-4bd5-bb3a-a921b5d30833)
       * [**Configuracion de New Relic en el repositorio del proyecto**](https://github.com/user-attachments/assets/207b08cc-3d2a-4852-994d-0e4e284d64af)
