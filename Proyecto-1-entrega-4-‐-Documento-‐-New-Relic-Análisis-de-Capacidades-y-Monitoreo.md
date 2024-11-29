@@ -10,8 +10,8 @@ Se utiliza herramienta Locust
 
 * ![image](https://github.com/user-attachments/assets/0db44d60-ecbf-4c97-baee-b5c8d2527555)
 * ![image](https://github.com/user-attachments/assets/d15cc7b5-31bb-4487-9ac4-a59aca19d9c8)
-* ![image](https://github.com/user-attachments/assets/3fb8d000-042f-4592-ac6b-321ef140073a)
 * ![image](https://github.com/user-attachments/assets/624e9695-18c5-4545-a1cd-b773cbec23b6)
+* ![image](https://github.com/user-attachments/assets/3fb8d000-042f-4592-ac6b-321ef140073a)
 
 * Se obtienen los siguientes resultados: 
 
