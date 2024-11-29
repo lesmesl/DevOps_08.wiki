@@ -128,12 +128,11 @@ ________________________________________________________
 #### Entregables:
 * **Microservicio Actualizado + Integración Continua + Entrega Continua + Monitoreo Continuo**
   * **Documentos Sustentación PDF Entrega 4**
-    * [**Proyecto 1 entrega 4 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf**]()
-    * [**Proyecto 1 entrega 4 - Documento - New Relic Configuración.pdf**]()
-    * [**Proyecto 1 entrega 4 - Documento - New Relic Analisis de Capacidades y Monitoreo.pdf**]()
+    * [**Proyecto 1 entrega 4 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf + New Relic Configuración + Analisis de Capacidades y Monitoreo**]()
+
 
   * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD) + Monitoreo Continuo(CM)**
-    - [**Página WIKI Proyecto Entrega 4  – Documento: Monitoreo Continuo (CM)**]()
+    - [**Página WIKI Proyecto Entrega 4  – Documento: Monitoreo Continuo (CM) + Analisis de Capacidades y Monitoreo **]()
     - [**Página WIKI Proyecto Entrega 4  – Documento: Analisis de Capacidades y Monitoreo**]()
     - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
     - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
