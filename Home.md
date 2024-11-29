@@ -142,9 +142,9 @@ ________________________________________________________
  * **Configuracion de plataformas de contenedores - AWS Fargate**
     * **Aplicación en ejecución sobre AWS Fargate accesible vía Postman**
       * **URL del microservicio desplegado en AWS Fargate** 
-        * **http://devops08-blacklist-v1-env.eba-q3pgpezy.us-east-1.elasticbeanstalk.com/** 
+        * **http://devops08loadbalancer-293547950.us-east-1.elb.amazonaws.com/** 
       * [**Evidencia del Deploy en AWS Fargate**]()
-      * [**Evidencia de Pruebas Exitosas con Postman**]()
+      * [**Evidencia de Pruebas Exitosas con Postman**](https://github.com/user-attachments/assets/5e56f62f-b94c-499f-9ecc-e3f51a2beb03)
 
   * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
     * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua - Despliegue continuo**
@@ -156,18 +156,20 @@ ________________________________________________________
 
   * **Configuracion de Monitoreo Continuo (CM)**
     * **Archivos de configuracion de New Relic**
-      * [**newrelic-config.yml**]()
-      * [**Configuración del Agente de New Relic en el Microservicio**]()
-      * [**Evidencia de Eventos desde el Entorno Cloud en New Relic**]()
+      * [**newrelic.ini**](https://github.com/lesmesl/DevOps_08/blob/main/newrelic.ini)
+      * [**newrelic - Configuraciones en el Docker Compose**](https://github.com/lesmesl/DevOps_08/blob/main/docker-compose.yml)
+      * [**Configuración del Agente de New Relic en el Microservicio**](https://github.com/user-attachments/assets/82a52bc4-3e79-4a50-809c-03d7e73f1745)
+      * [**Evidencia de Eventos desde el Entorno Cloud en New Relic**](https://github.com/user-attachments/assets/00df575f-c0ec-4fc3-8319-cc6b93ec7842)
 
   * **Evidencias de Pipelines y New Relic**
     * **Pipeline de Integración Continua Exitoso + Entrega Continuo Exitoso**
       * [**IC Exitoso + CD Exitoso**]()
     * **Configuración y Capturas de New Relic**
-      * [**Cuenta de New Relic**]()
-      * [**Configuracion de New Relic en el repositorio del proyecto**]()
-      * [**Verificacion de que los eventos lleguen a New Relic desde el ambiente de desarrollo**]()
-      * [**Despliegue con Pipeline CI/CD sobre AWS Fargate y verificar que los evento lleguen a New Relic desde el ambiente Cloud**]()
+      * [**Cuenta de New Relic**](https://github.com/user-attachments/assets/2bde67f0-00f1-4bd5-bb3a-a921b5d30833)
+      * [**Configuracion de New Relic en el repositorio del proyecto**](https://github.com/user-attachments/assets/207b08cc-3d2a-4852-994d-0e4e284d64af)
+        * [**Actualización de Dockerfile**](https://github.com/user-attachments/assets/94d0b14e-f17b-44c7-a0e1-6524fefe0ec2)
+      * [**Verificacion de que los eventos lleguen a New Relic desde el ambiente de desarrollo**](https://github.com/user-attachments/assets/e4238567-6fff-4779-9b51-ba639236df58)
+      * [**Despliegue con Pipeline CI/CD sobre AWS Fargate y verificar que los evento lleguen a New Relic desde el ambiente Cloud**](https://github.com/user-attachments/assets/cc960b4b-aa4e-4732-a08f-b8412c1b3f25)
       * [**Dashboard de New Relic**]()
       * [**Tiempo de respuesta de los servicios**]()
       * [**Tiempo de respuesta de la DB**]()
