@@ -78,6 +78,21 @@ El monitoreo de la base de datos incluyó la evaluación de consultas ejecutadas
 * ![image](https://github.com/user-attachments/assets/bdceca66-3012-4e8e-b9c4-61fb605999ff)
 
 
+
+* Prueba de 100 usuarios 
+Herramienta Locust 
+* ![image](https://github.com/user-attachments/assets/a1999c5c-baf3-490a-bb7f-4f12e4572f16)
+* ![image](https://github.com/user-attachments/assets/cc96f156-eed4-40fe-a67b-271c04bc4d31)
+* ![image](https://github.com/user-attachments/assets/181bf13d-4e26-4701-8323-0a338ecfe40a)
+ 
+* El tiempo de respuesta se aumento 
+* 
+![image](https://github.com/user-attachments/assets/326982cd-11b9-40a0-ac94-39c6a60ac920)
+
+Se obtiene error y no se despliegue la base de datos. 
+![image](https://github.com/user-attachments/assets/bdfb4ab2-509c-4982-bab7-d146b0b5ddbd)
+
+
 ---
 
 ## 2. Análisis de Capacidades de Monitoreo del Apdex
