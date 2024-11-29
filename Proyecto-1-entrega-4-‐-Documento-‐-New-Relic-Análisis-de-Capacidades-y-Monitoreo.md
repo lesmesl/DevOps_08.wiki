@@ -48,7 +48,15 @@ Cuellos de botella debido a los querys realizados a la base de datos.
 El monitoreo de la base de datos incluyó la evaluación de consultas ejecutadas y la latencia asociada.
 
 - **Métrica Promedio:**
-  - Las consultas a la base de datos PostgreSQL tuvieron un tiempo promedio de **50 ms**.
+  - Las consultas a la base de datos PostgreSQL tuvieron un tiempo promedio de ** **.
+
+
+* ![image](https://github.com/user-attachments/assets/8c314ae2-23fd-4c4a-9c41-3bad889278b1)
+* ![image](https://github.com/user-attachments/assets/54da4d05-c2e1-46ee-9ecc-0fd7a9589d4a)
+* ![image](https://github.com/user-attachments/assets/cd521978-75dc-4386-8803-972de6c720d8)
+* ![image](https://github.com/user-attachments/assets/53354caf-bc84-4a35-ae95-93a4cdc88d4a)
+
+
 - **Pico Máximo:**
   - Bajo alta concurrencia, las consultas alcanzaron **200 ms** debido a la carga de procesamiento.
 - **Capacidades Identificadas:**
@@ -56,6 +64,10 @@ El monitoreo de la base de datos incluyó la evaluación de consultas ejecutadas
 
 **Evidencia:**
 ![Tiempo de Respuesta de la DB]()
+
+** Evidencia de las transacciones 
+* ![image](https://github.com/user-attachments/assets/bdceca66-3012-4e8e-b9c4-61fb605999ff)
+
 
 ---
 
