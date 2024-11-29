@@ -5,6 +5,16 @@
 
 ### 1.1 **Tiempo de Respuesta de los Servicios**
 El tiempo de respuesta del microservicio fue monitoreado utilizando las herramientas de trazabilidad distribuida y análisis de transacciones de New Relic.
+
+Se utiliza herramienta Locust 
+
+* ![image](https://github.com/user-attachments/assets/0db44d60-ecbf-4c97-baee-b5c8d2527555)
+* ![image](https://github.com/user-attachments/assets/d15cc7b5-31bb-4487-9ac4-a59aca19d9c8)
+* ![image](https://github.com/user-attachments/assets/3fb8d000-042f-4592-ac6b-321ef140073a)
+* ![image](https://github.com/user-attachments/assets/624e9695-18c5-4545-a1cd-b773cbec23b6)
+
+* Se obtienen los siguientes resultados: 
+
 1. Introducción
 Este reporte documenta los resultados de las pruebas de estrés realizadas sobre el servidor usando Locust. Las pruebas se ejecutaron sobre tres endpoints:
   * GET /blacklists/ping: Verifica si el servidor está operativo.
