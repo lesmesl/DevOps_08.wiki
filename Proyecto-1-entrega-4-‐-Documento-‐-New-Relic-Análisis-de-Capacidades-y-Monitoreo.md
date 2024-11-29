@@ -92,6 +92,7 @@ Herramienta Locust
 Se obtiene error y no se despliegue la base de datos. 
 ![image](https://github.com/user-attachments/assets/bdfb4ab2-509c-4982-bab7-d146b0b5ddbd)
 ![image](https://github.com/user-attachments/assets/1834ed4b-2045-4cab-b3b6-c424c37280d7)
+![image](https://github.com/user-attachments/assets/ceebb427-c1f8-4b8c-83d5-3d41994098ec)
 
 
 ---
