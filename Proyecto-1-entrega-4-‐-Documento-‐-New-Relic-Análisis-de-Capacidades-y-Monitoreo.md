@@ -46,7 +46,7 @@ Se llevaron a cabo tres tipos de pruebas, con diferentes configuraciones de usua
   * Tasa de Errores: 3%
 
   - **Pico Máximo:**
-    - Durante las pruebas de estrés, el tiempo de respuesta alcanzó un máximo de **8.27 ms ** con 1 solicitudes simultáneas.
+    - Durante las pruebas de estrés, el tiempo de respuesta alcanzó un máximo de ** ms ** con 1 solicitudes simultáneas.
 
 ![image](https://github.com/user-attachments/assets/d35f36b4-72e0-4824-b505-556119d75a20)
 
@@ -68,12 +68,11 @@ El monitoreo de la base de datos incluyó la evaluación de consultas ejecutadas
 
 
 - **Pico Máximo:**
-  - Bajo alta concurrencia, las consultas alcanzaron **200 ms** debido a la carga de procesamiento.
+  - Bajo alta concurrencia, las consultas alcanzaron **  ms** debido a la carga de procesamiento.
 - **Capacidades Identificadas:**
   - New Relic ofrece un desglose detallado del tiempo de ejecución de consultas, identificando las más costosas y permitiendo optimizaciones en la estructura de la base de datos o en los índices.
 
 **Evidencia:**
-![Tiempo de Respuesta de la DB]()
 
 ** Evidencia de las transacciones 
 * ![image](https://github.com/user-attachments/assets/bdceca66-3012-4e8e-b9c4-61fb605999ff)
