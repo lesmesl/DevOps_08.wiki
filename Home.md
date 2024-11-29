@@ -130,20 +130,18 @@ ________________________________________________________
   * **Documentos Sustentación PDF Entrega 4**
     * [**Proyecto 1 entrega 4 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf + New Relic Configuración + Analisis de Capacidades y Monitoreo**]()
 
-
   * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD) + Monitoreo Continuo(CM)**
-    - [**Página WIKI Proyecto Entrega 4  – Documento: Monitoreo Continuo (CM) + Analisis de Capacidades y Monitoreo **]()
-    - [**Página WIKI Proyecto Entrega 4  – Documento: Analisis de Capacidades y Monitoreo**]()
+    - [**Página WIKI Proyecto Entrega 4  – Documento: Monitoreo Continuo (CM) + Analisis de Capacidades y Monitoreo **](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-entrega-4-%E2%80%93-Documento:-Monitoreo-Continuo-(CM))
     - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
     - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
-    * [**Workspace de Colecciones Postman: Lista Negra API Postman Actualización**](https://blue-station-32150.postman.co/workspace/038a15bb-1801-4e03-a3ef-d92eb8e09b7e/collection/30632007-9b3d1715-a529-41fd-9c5a-cdce87c6e4f7)
+    * [**Workspace de Colecciones Postman: Lista Negra API Postman Actualización**](https://speeding-sunset-217733.postman.co/workspace/0b084a12-7986-48bb-8cf3-1976dc6b6a5a)
     * [**Código de Colecciones Postman: Actualización**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
  
  * **Configuracion de plataformas de contenedores - AWS Fargate**
     * **Aplicación en ejecución sobre AWS Fargate accesible vía Postman**
       * **URL del microservicio desplegado en AWS Fargate** 
         * **http://devops08loadbalancer-293547950.us-east-1.elb.amazonaws.com/** 
-      * [**Evidencia del Deploy en AWS Fargate**]()
+      * [**Evidencia del Deploy en AWS Fargate**](https://github.com/user-attachments/assets/a4f334ac-21af-4685-ad38-ada58d13696c)
       * [**Evidencia de Pruebas Exitosas con Postman**](https://github.com/user-attachments/assets/5e56f62f-b94c-499f-9ecc-e3f51a2beb03)
 
   * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
