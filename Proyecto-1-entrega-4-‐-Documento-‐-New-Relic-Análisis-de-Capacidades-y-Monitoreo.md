@@ -1,36 +1,42 @@
-Proyecto 1 entrega 4 - Documento - New Relic Análisis de Capacidades y Monitoreo
+# Proyecto 1 entrega 4 - Documento - New Relic Análisis de Capacidades y Monitoreo
 
 ## 1. Análisis de Capacidades de Monitoreo del Desempeño a Nivel de Aplicación
-
-2. Objetivos de las Pruebas
-Determinar el comportamiento del servidor bajo diferentes niveles de carga de usuarios simultáneos.
-Identificar el umbral de fallos y posibles puntos de optimización del servidor.
-3. Configuración del Ambiente de Pruebas
-Herramienta de Pruebas: Locust.
-Monitoreo: NewRelic se utilizó para realizar el monitoreo del rendimiento del servidor durante las pruebas.
-Ambiente: Servidor desplegado en un entorno de desarrollo similar al de producción.
-Endpoints Evaluados: GET /blacklists/ping, POST /blacklists, GET /blacklists/[testemail@example.com](mailto:testemail@example.com).
-4. Tipos de Pruebas Realizadas
-Se llevaron a cabo tres tipos de pruebas, con diferentes configuraciones de usuarios y frecuencia de solicitudes.
-4.1 Prueba 1: Estrés con 1 Usuario
-Usuarios Simultáneos: 1
-Frecuencia de Solicitudes: Cada usuario envía una solicitud a los tres endpoints cada 10 segundos.
-Objetivo: Medir el rendimiento básico del servidor con carga mínima.
 
 
 ### 1.1 **Tiempo de Respuesta de los Servicios**
 El tiempo de respuesta del microservicio fue monitoreado utilizando las herramientas de trazabilidad distribuida y análisis de transacciones de New Relic.
+1. Introducción
+Este reporte documenta los resultados de las pruebas de estrés realizadas sobre el servidor usando Locust. Las pruebas se ejecutaron sobre tres endpoints:
+  * GET /blacklists/ping: Verifica si el servidor está operativo.
+  * POST /blacklists: Crea un nuevo recurso de email en el servidor.
+  * Headers: ‘Authorization: Bearer {{token_valid}}’, ‘Content-Type: application/json’
+  * Body: { “email”: “[testemail@example.com](mailto:testemail@example.com)”, “app_uuid”: “123e4567-e89b-12d3-a456-426614174000", “blocked_reason”: “Suspicious activity” }
+  * GET /blacklists/[testemail@example.com](mailto:testemail@example.com): Recupera un email existente del servidor.
+  * Headers: ‘Authorization: Bearer {{token_valid}}’
+  * Se realizaron tres tipos de pruebas para evaluar el rendimiento y la capacidad del servidor bajo diferentes cargas de usuarios.
+2. Objetivos de las Pruebas
+  * Determinar el comportamiento del servidor bajo diferentes niveles de carga de usuarios simultáneos.
+  * Identificar el umbral de fallos y posibles puntos de optimización del servidor.
+3. Configuración del Ambiente de Pruebas
+  * Herramienta de Pruebas: Locust.
+  * Monitoreo: NewRelic se utilizó para realizar el monitoreo del rendimiento del servidor durante las pruebas.
+  * Ambiente: Servidor desplegado en un entorno de desarrollo similar al de producción.
+  * Endpoints Evaluados: GET /blacklists/ping, POST /blacklists, GET /blacklists/[testemail@example.com](mailto:testemail@example.com).
+4. Tipos de Pruebas Realizadas
+Se llevaron a cabo tres tipos de pruebas, con diferentes configuraciones de usuarios y frecuencia de solicitudes.
+* 4.1 Prueba 1: Estrés con 1 Usuario
+  * Usuarios Simultáneos: 1
+  * Frecuencia de Solicitudes: Cada usuario envía una solicitud a los tres endpoints cada 10 segundos.
+  * Objetivo: Medir el rendimiento básico del servidor con carga mínima.
+  * Resultados
+    * Tiempo de Respuesta Promedio:
+    * GET /blacklists/ping: 129 ms
+    * POST /blacklists: 2358 ms
+    * GET /blacklists/[testemail@example.com](mailto:testemail@example.com): 115 ms
+  * Tasa de Errores: 3%
 
-- **Métrica Promedio:** 
-Resultados
-Tiempo de Respuesta Promedio:
-GET /blacklists/ping: 129 ms
-POST /blacklists: 2358 ms
-GET /blacklists/[testemail@example.com](mailto:testemail@example.com): 115 ms
-Tasa de Errores: 3%
-
-- **Pico Máximo:**
-  - Durante las pruebas de estrés, el tiempo de respuesta alcanzó un máximo de **8.27 ms ** con 1 solicitudes simultáneas.
+  - **Pico Máximo:**
+    - Durante las pruebas de estrés, el tiempo de respuesta alcanzó un máximo de **8.27 ms ** con 1 solicitudes simultáneas.
 
 ![image](https://github.com/user-attachments/assets/d35f36b4-72e0-4824-b505-556119d75a20)
 
