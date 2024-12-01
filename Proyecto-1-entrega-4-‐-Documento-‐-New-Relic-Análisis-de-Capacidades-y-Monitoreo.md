@@ -55,10 +55,12 @@ Cuellos de botella debido a los querys realizados a la base de datos.
 ---
 
 ### 1.2 **Tiempo de Respuesta de la Base de Datos**
-El monitoreo de la base de datos incluyó la evaluación de consultas ejecutadas y la latencia asociada.
+El monitoreo de la base de datos incluyó la evaluación detallada de las consultas ejecutadas y la latencia asociada. A continuación, se presentan los resultados obtenidos:
 
 - **Métrica Promedio:**
-  - Las consultas a la base de datos PostgreSQL tuvieron un tiempo promedio de ** **.
+* Tiempo Promedio de Consultas:
+  * Las consultas a la base de datos PostgreSQL tuvieron un tiempo promedio de ejecución de 3.37 ms para operaciones SELECT.
+  * Operaciones COMMIT y INSERT presentaron tiempos promedio de 2.16 ms y 2.14 ms, respectivamente.
 
 
 * ![image](https://github.com/user-attachments/assets/8c314ae2-23fd-4c4a-9c41-3bad889278b1)
@@ -67,10 +69,19 @@ El monitoreo de la base de datos incluyó la evaluación de consultas ejecutadas
 * ![image](https://github.com/user-attachments/assets/53354caf-bc84-4a35-ae95-93a4cdc88d4a)
 
 
-- **Pico Máximo:**
-  - Bajo alta concurrencia, las consultas alcanzaron **  ms** debido a la carga de procesamiento.
-- **Capacidades Identificadas:**
-  - New Relic ofrece un desglose detallado del tiempo de ejecución de consultas, identificando las más costosas y permitiendo optimizaciones en la estructura de la base de datos o en los índices.
+- **Pico Máximo**
+* Consultas Lentas Bajo Alta Concurrencia:
+  * Durante pruebas de estrés con más de 100 usuarios concurrentes, las consultas SELECT alcanzaron picos de hasta 30,000 ms, indicando saturación en la base de datos debido a la falta de optimización en las consultas y configuración de la conexión.
+
+- **Capacidades Identificadas**
+* Análisis de Consultas:
+  * New Relic permitió identificar que las operaciones SELECT fueron las más costosas, representando el 44.08% del tiempo total de operaciones.
+  * Las operaciones COMMIT e INSERT también contribuyeron significativamente, con un 25.11% y 24.93%, respectivamente.
+  * Operaciones de ROLLBACK ocuparon un menor porcentaje, pero con un tiempo promedio de ejecución eficiente de 0.368 ms.
+
+- **Visualización y Optimización:**
+  * New Relic proporcionó un desglose gráfico detallado del tiempo de ejecución por tipo de consulta, destacando las más costosas en términos de recursos.
+  * Se identificó la necesidad de optimizar índices en las tablas relacionadas con las consultas SELECT, lo cual podría reducir drásticamente los tiempos promedio.
 
 **Evidencia:**
 
