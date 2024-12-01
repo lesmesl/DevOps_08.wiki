@@ -128,8 +128,7 @@ ________________________________________________________
 #### Entregables:
 * **Microservicio Actualizado + Integración Continua + Entrega Continua + Monitoreo Continuo**
   * **Documentos Sustentación PDF Entrega 4**
-    * [**Proyecto 1 entrega 4 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf + New relic.pdf**](https://github.com/user-attachments/files/17967637/New.relic.2.pdf)
-    * [**New Relic Configuración + Analisis de Capacidades y Monitoreo**]()
+    * [**Proyecto 1 entrega 4 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy + New relic.pdf**]()
 
   * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD) + Monitoreo Continuo(CM)**
     - [**Página WIKI Proyecto Entrega 4  – Documento: Monitoreo Continuo (CM) + Analisis de Capacidades y Monitoreo**](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-entrega-4-%E2%80%93-Documento:-Monitoreo-Continuo-(CM))
@@ -157,6 +156,7 @@ ________________________________________________________
     * **Archivos de configuracion de New Relic**
       * [**newrelic.ini**](https://github.com/lesmesl/DevOps_08/blob/main/newrelic.ini)
       * [**newrelic - Configuraciones en el Docker Compose**](https://github.com/lesmesl/DevOps_08/blob/main/docker-compose.yml)
+      * [**newrelic - Archivo de Escenarios de Pruebas con Locust**](https://github.com/lesmesl/DevOps_08/blob/main/locust.py)
       * [**Configuración del Agente de New Relic en el Microservicio**](https://github.com/user-attachments/assets/82a52bc4-3e79-4a50-809c-03d7e73f1745)
       * [**Evidencia de Eventos desde el Entorno Cloud en New Relic**](https://github.com/user-attachments/assets/00df575f-c0ec-4fc3-8319-cc6b93ec7842)
 
