@@ -196,3 +196,65 @@ Se recomienda configurar alertas basadas en:
 
 
 ## Enlaces a Recursos
+
+#### Entregables:
+* **Microservicio Actualizado + Integración Continua + Entrega Continua + Monitoreo Continuo**
+  * **Documentos Sustentación PDF Entrega 4**
+    * [**Proyecto 1 entrega 4 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy + New relic.pdf**](https://github.com/user-attachments/files/17968006/Proyecto.1.entrega.4.Documento.1.pdf)
+
+
+  * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD) + Monitoreo Continuo(CM)**
+    - [**Página WIKI Proyecto Entrega 4  – Documento: Monitoreo Continuo (CM) + Analisis de Capacidades y Monitoreo**](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-entrega-4-%E2%80%93-Documento:-Monitoreo-Continuo-(CM))
+    - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
+    - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
+    * [**Workspace de Colecciones Postman: Lista Negra API Postman Actualización**](https://speeding-sunset-217733.postman.co/workspace/0b084a12-7986-48bb-8cf3-1976dc6b6a5a)
+    * [**Código de Colecciones Postman: Actualización**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Blacklist%20Service%20API.postman_collection.json)
+ 
+ * **Configuracion de plataformas de contenedores - AWS Fargate**
+    * **Aplicación en ejecución sobre AWS Fargate accesible vía Postman**
+      * **URL del microservicio desplegado en AWS Fargate** 
+        * **http://devops08loadbalancer-293547950.us-east-1.elb.amazonaws.com/** 
+      * [**Evidencia del Deploy en AWS Fargate**](https://github.com/user-attachments/assets/a4f334ac-21af-4685-ad38-ada58d13696c)
+      * [**Evidencia de Pruebas Exitosas con Postman**](https://github.com/user-attachments/assets/5e56f62f-b94c-499f-9ecc-e3f51a2beb03)
+
+  * **Configuracion del Pipeline de Integración Continua (CI) + Entrega Continua (CD)**
+    * **Archivos de configuracion en el repositorio para construcción de artefactos - Integración continua - Despliegue continuo**
+      * [**Archivo Buildspec.yml**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/buildspec.yml) 
+      * [**Archivo appspec.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/appspec.json) 
+      * [**Archivo taskdef.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/taskdef.json)
+      * [**Archivo imagedefinitions.json**](https://github.com/a-rodriguez-c/DevOps_08/blob/feature/ci_cd_fargate/imagedefinitions.json)
+      * [**Archivo Dockerfile**](https://github.com/a-rodriguez-c/DevOps_08/blob/main/Dockerfile)
+
+  * **Configuracion de Monitoreo Continuo (CM)**
+    * **Archivos de configuracion de New Relic**
+      * [**Newrelic.ini**](https://github.com/lesmesl/DevOps_08/blob/main/newrelic.ini)
+      * [**Docker-compose.yml - Archivo Configuraciones en el Docker Compose**](https://github.com/lesmesl/DevOps_08/blob/main/docker-compose.yml)
+      * [**Locust.py - Archivo de Escenarios de Pruebas con Locust**](https://github.com/lesmesl/DevOps_08/blob/main/locust.py)
+      * [**Configuración del Agente de New Relic en el Microservicio**](https://github.com/user-attachments/assets/82a52bc4-3e79-4a50-809c-03d7e73f1745)
+      * [**Evidencia de Eventos desde el Entorno Cloud en New Relic**](https://github.com/user-attachments/assets/00df575f-c0ec-4fc3-8319-cc6b93ec7842)
+
+  * **Evidencias de Pipelines y New Relic**
+    * **Pipeline de Integración Continua Exitoso + Entrega Continuo Exitoso**
+      * [**IC Exitoso + CD Exitoso**](https://github.com/user-attachments/assets/87161bbc-52aa-4975-88f8-92408ac95fab)
+    * **Configuración y Capturas de New Relic**
+      * [**Cuenta de New Relic**](https://github.com/user-attachments/assets/2bde67f0-00f1-4bd5-bb3a-a921b5d30833)
+      * [**Configuracion de New Relic en el repositorio del proyecto**](https://github.com/user-attachments/assets/207b08cc-3d2a-4852-994d-0e4e284d64af)
+        * [**Actualización de Dockerfile**](https://github.com/user-attachments/assets/94d0b14e-f17b-44c7-a0e1-6524fefe0ec2)
+      * [**Verificacion de que los eventos lleguen a New Relic desde el ambiente de desarrollo**](https://github.com/user-attachments/assets/e4238567-6fff-4779-9b51-ba639236df58)
+      * [**Despliegue con Pipeline CI/CD sobre AWS Fargate y verificar que los evento lleguen a New Relic desde el ambiente Cloud**](https://github.com/user-attachments/assets/cc960b4b-aa4e-4732-a08f-b8412c1b3f25)
+      * [**Dashboard de New Relic**](https://github.com/user-attachments/assets/de21fa20-5512-43fe-8f03-9c248ccb73d6)
+
+
+  * Evidencias de de Analisis y Capacidades de Monitoreo -  Pruebas de Stress 
+    * **Capacidades de Monitoreo del Desempeño a nivel de la Aplicación**
+      * [**Tiempo de Respuesta de servicios**](https://github.com/user-attachments/assets/e63c1e82-d824-4559-a360-585cb83285ae)
+      * [**Tiempo de Respuesta de la Base de Datos**](https://github.com/user-attachments/assets/aa5b4575-ad7a-48e2-a3e1-98606e1231de)
+    * **Capacidades de Monitoreo del Apdex**
+      * [**Análisis del Apdex**](https://github.com/user-attachments/assets/03b71eb8-f71e-49df-ba26-b08f84bc5746)
+    * **Capacidades de capacidades de Registro y Monitoreo de errores a nivel de Aplicación**
+      * [**Errores Registrados en New Relic**](https://github.com/user-attachments/assets/2df2b788-281b-47c0-87c1-e620513383bb)
+    * **Capacidades de Configuración de Alertas**
+      * [**Alertas Configuradas en New Relic**](https://github.com/user-attachments/assets/4a9a2b91-0abc-43f1-ae41-1ec75cf58610)
+
+  * **Video Sustentación**
+    - [**Video Sustentación del Proyecto Entrega 4 - Monitoreo Continuo**](https://youtu.be/KNeJAbk-ozU)
