@@ -128,11 +128,11 @@ ________________________________________________________
 #### Entregables:
 * **Microservicio Actualizado + Integración Continua + Entrega Continua + Monitoreo Continuo**
   * **Documentos Sustentación PDF Entrega 4**
-    * [**Proyecto 1 entrega 4 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf + New relic.pdf](https://github.com/user-attachments/files/17967637/New.relic.2.pdf)
-    * [New Relic Configuración + Analisis de Capacidades y Monitoreo**]()
+    * [**Proyecto 1 entrega 4 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy.pdf + New relic.pdf**](https://github.com/user-attachments/files/17967637/New.relic.2.pdf)
+    * [**New Relic Configuración + Analisis de Capacidades y Monitoreo**]()
 
   * **Backend REST funcional Blacklist + Integración Continua(IC) + Entrega Continua(CD) + Monitoreo Continuo(CM)**
-    - [**Página WIKI Proyecto Entrega 4  – Documento: Monitoreo Continuo (CM) + Analisis de Capacidades y Monitoreo **](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-entrega-4-%E2%80%93-Documento:-Monitoreo-Continuo-(CM))
+    - [**Página WIKI Proyecto Entrega 4  – Documento: Monitoreo Continuo (CM) + Analisis de Capacidades y Monitoreo**](https://github.com/lesmesl/DevOps_08/wiki/Proyecto-1-entrega-4-%E2%80%93-Documento:-Monitoreo-Continuo-(CM))
     - [**Código del Microservicio**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src)
     - [**Código de Tests - Pruebas unitarias**](https://github.com/a-rodriguez-c/DevOps_08/tree/main/src/tests)
     * [**Workspace de Colecciones Postman: Lista Negra API Postman Actualización**](https://speeding-sunset-217733.postman.co/workspace/0b084a12-7986-48bb-8cf3-1976dc6b6a5a)
