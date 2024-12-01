@@ -168,7 +168,7 @@ ________________________________________________________
         * [**Actualización de Dockerfile**](https://github.com/user-attachments/assets/94d0b14e-f17b-44c7-a0e1-6524fefe0ec2)
       * [**Verificacion de que los eventos lleguen a New Relic desde el ambiente de desarrollo**](https://github.com/user-attachments/assets/e4238567-6fff-4779-9b51-ba639236df58)
       * [**Despliegue con Pipeline CI/CD sobre AWS Fargate y verificar que los evento lleguen a New Relic desde el ambiente Cloud**](https://github.com/user-attachments/assets/cc960b4b-aa4e-4732-a08f-b8412c1b3f25)
-      * [**Dashboard de New Relic**]()
+      * [**Dashboard de New Relic**](https://github.com/user-attachments/assets/de21fa20-5512-43fe-8f03-9c248ccb73d6)
       * [**Tiempo de respuesta de los servicios**]()
       * [**Tiempo de respuesta de la DB**]()
       * [**Monitoreo del Apdex**]()      
