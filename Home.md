@@ -154,9 +154,9 @@ ________________________________________________________
 
   * **Configuracion de Monitoreo Continuo (CM)**
     * **Archivos de configuracion de New Relic**
-      * [**newrelic.ini**](https://github.com/lesmesl/DevOps_08/blob/main/newrelic.ini)
-      * [**newrelic - Configuraciones en el Docker Compose**](https://github.com/lesmesl/DevOps_08/blob/main/docker-compose.yml)
-      * [**newrelic - Archivo de Escenarios de Pruebas con Locust**](https://github.com/lesmesl/DevOps_08/blob/main/locust.py)
+      * [**Newrelic.ini**](https://github.com/lesmesl/DevOps_08/blob/main/newrelic.ini)
+      * [**Docker-compose.yml - Archivo Configuraciones en el Docker Compose**](https://github.com/lesmesl/DevOps_08/blob/main/docker-compose.yml)
+      * [**Locust.py - Archivo de Escenarios de Pruebas con Locust**](https://github.com/lesmesl/DevOps_08/blob/main/locust.py)
       * [**Configuración del Agente de New Relic en el Microservicio**](https://github.com/user-attachments/assets/82a52bc4-3e79-4a50-809c-03d7e73f1745)
       * [**Evidencia de Eventos desde el Entorno Cloud en New Relic**](https://github.com/user-attachments/assets/00df575f-c0ec-4fc3-8319-cc6b93ec7842)
 
@@ -172,7 +172,7 @@ ________________________________________________________
       * [**Dashboard de New Relic**](https://github.com/user-attachments/assets/de21fa20-5512-43fe-8f03-9c248ccb73d6)
 
 
-  * Evidencias de la Documentación de Analisis y Capacidades de Monitoreo -  Pruebas de Stress 
+  * Evidencias de de Analisis y Capacidades de Monitoreo -  Pruebas de Stress 
     * **Capacidades de Monitoreo del Desempeño a nivel de la Aplicación**
       * [**Tiempo de Respuesta de servicios**](https://github.com/user-attachments/assets/e63c1e82-d824-4559-a360-585cb83285ae)
       * [**Tiempo de Respuesta de la Base de Datos**](https://github.com/user-attachments/assets/aa5b4575-ad7a-48e2-a3e1-98606e1231de)
