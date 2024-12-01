@@ -33,7 +33,8 @@ En esta cuarta entrega, se integró **New Relic** como herramienta de monitoreo 
 ## Proceso de Implementación
 
 ### Proyecto 1 entrega 4 
-* [**Consultar PFD Proyecto 1 entrega 4 - Documento - AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy + New relic.pdf**](https://github.com/user-attachments/files/17968006/Proyecto.1.entrega.4.Documento.1.pdf)
+* [**Proyecto 1 entrega 4 - Documento: AWS Fargate + Aws CodeBuild + AWS CodePipeline + AWS CodeDeploy + New relic.pdf**](https://github.com/user-attachments/files/17968006/Proyecto.1.entrega.4.Documento.1.pdf)
+* [**Video Sustentación del Proyecto Entrega 4 - Monitoreo Continuo**](https://youtu.be/KNeJAbk-ozU)
 
 ### Integración con New Relic
 La integración con New Relic permitió monitorear el desempeño del sistema de manera continua. Las actividades incluyeron:
@@ -44,7 +45,11 @@ La integración con New Relic permitió monitorear el desempeño del sistema de 
   - Modificación del `Dockerfile` para incluir las variables de configuración y el archivo `newrelic.ini`.
   - Validación local utilizando `docker-compose`.
 
-![image](https://github.com/user-attachments/assets/038fd13c-f69e-488a-86a7-f4488e1ca865)
+* ![image](https://github.com/user-attachments/assets/0129998d-b279-43db-8c2c-e206345f6f02)
+* ![image](https://github.com/user-attachments/assets/39345419-a666-4a5c-a45e-2a048f916c68)
+* ![image](https://github.com/user-attachments/assets/18487c25-a159-4b75-b4ae-34f13da54af3)
+* ![image](https://github.com/user-attachments/assets/038fd13c-f69e-488a-86a7-f4488e1ca865)
+* ![image](https://github.com/user-attachments/assets/94602509-1fbb-41a6-bc40-1f20d97a8487)
 
 
 ### Despliegue en AWS Fargate
@@ -56,6 +61,9 @@ El despliegue de los microservicios en AWS Fargate se realizó siguiendo buenas 
   - Creación de `Target Groups` y configuración de listeners en los puertos 80 y 8080.
   - Definición de reglas de tráfico y grupos de seguridad para un flujo seguro.
 
+* ![image](https://github.com/user-attachments/assets/e4dd9f1e-dfa9-4480-8d87-145b3035c0d3)
+
+
 ### Configuración del Cluster y Servicios en ECS
 Se estableció un entorno robusto para la ejecución de tareas:
 - **Creación de un cluster Fargate:**  
@@ -64,7 +72,9 @@ Se estableció un entorno robusto para la ejecución de tareas:
   - Implementación de estrategias para garantizar despliegues seguros y sin interrupciones.
   - Asociación del servicio con el balanceador de carga y los `Target Groups`.
 
-![image](https://github.com/user-attachments/assets/b1166416-38eb-45cb-9ff4-fa3d4922e9f5)
+* ![image](https://github.com/user-attachments/assets/b19e4cd4-4df1-4324-858a-a24dbaa43ed6)
+* ![image](https://github.com/user-attachments/assets/1fb34a27-bb7f-47f7-b877-2f9d96c81d67)
+* ![image](https://github.com/user-attachments/assets/a3a66f21-0ff9-486b-8150-b54bf8d08407)
 
 
 ### **Pipeline CI + CM**
